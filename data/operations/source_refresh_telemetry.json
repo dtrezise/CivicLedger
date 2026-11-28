@@ -5,9 +5,9 @@
       "baseline_schema_version": "house-disclosure-index-v1",
       "baseline_summary_sha256": "a41c8f1355180c8aaf1ca23efb99c1c8cace62b1ede358c2f144dfae5ac66aff",
       "count_metric": "source_index_row_count",
-      "current_record_count": 41678,
+      "current_record_count": 48566,
       "current_schema_version": "house-disclosure-index-v1",
-      "current_summary_sha256": "508867231e23d0e9b1d09f5c38e9bdc2831f45a303ba16af712a2a1130b4bb6d",
+      "current_summary_sha256": "c66bfc5f83ad343ef766be50fccf462a13f66f5090a8c30a6b9a12dc7108494f",
       "path": "data/disclosures/house_disclosure_index.json",
       "source_id": "house-disclosure-index",
       "status": "changed"
@@ -73,11 +73,11 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-11-27",
+  "generated_at": "2026-11-28",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
-    "p50": 663.0,
+    "p50": 654.0,
     "p95": 4551.0,
     "runs": [
       {
@@ -1240,6 +1240,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-11-27T19:32:25Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-11-28T18:27:35Z",
+        "duration_seconds": 532.0,
+        "failure_count": 0,
+        "run_id": "46175039193-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-11-28T18:18:43Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1467,8 +1476,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 129,
-    "refresh_run_count": 129,
+    "measured_refresh_count": 130,
+    "refresh_run_count": 130,
     "source_failure_count": 36
   }
 }

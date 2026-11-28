@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149266814,
+        "current": 149265816,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -57,7 +57,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2705570,
+      "bytes": 2705564,
       "group": "timelines",
       "key": "congress:C000174",
       "path": "data/partitions/timelines/congress-c000174.json",
@@ -87,20 +87,20 @@
       "bytes": 4537247,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149266814
+    "total_bytes": 149265816
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6038210
+      "total_bytes": 6035211
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30218018
+      "total_bytes": 30223393
     },
     "roles": {
       "candidate_bytes": 2668211,
@@ -109,10 +109,10 @@
       "total_bytes": 3370254
     },
     "timelines": {
-      "candidate_bytes": 18603397,
+      "candidate_bytes": 18603391,
       "candidate_count": 6,
       "partition_count": 366,
-      "total_bytes": 101084087
+      "total_bytes": 101081292
     }
   },
   "large_bootstrap_artifacts_kept_static": [
@@ -136,9 +136,9 @@
   },
   "projected_static_footprint_if_candidates_moved": {
     "asset_count": 432,
-    "bytes_removed": 21271608,
+    "bytes_removed": 21271602,
     "candidate_count": 7,
-    "remaining_total_bytes": 127995206
+    "remaining_total_bytes": 127994214
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 415,
-    "manifest_sha256": "6c5b773c4fe316e1224842392a7f6e2c15dfcb79c058b1f5ce85c0b3cb4468ca"
+    "manifest_sha256": "10b45d9ab1f58d6b7cc2f727f3207e7911b9fcab762eeef654b0bf0b15e9f9e2"
   }
 }

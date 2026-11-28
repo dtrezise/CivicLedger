@@ -844,27 +844,27 @@
     {
       "delta_from_previous_week": {
         "declared_artifact_count": 2,
-        "public_artifact_bytes": 252010,
+        "public_artifact_bytes": 250973,
         "query_partition_count": 2,
-        "static_asset_bytes": 252777,
+        "static_asset_bytes": 251779,
         "static_asset_count": 2
       },
       "iso_week": "2026-W48",
-      "observed_on": "2026-11-27",
+      "observed_on": "2026-11-28",
       "public_artifacts": {
         "declared_artifact_count": 422,
         "groups": {
           "bootstrap": {
             "artifact_count": 7,
-            "total_bytes": 5759469
+            "total_bytes": 5758851
           },
           "events": {
             "artifact_count": 18,
-            "total_bytes": 6038210
+            "total_bytes": 6035211
           },
           "market": {
             "artifact_count": 28,
-            "total_bytes": 30218018
+            "total_bytes": 30223393
           },
           "roles": {
             "artifact_count": 3,
@@ -872,7 +872,7 @@
           },
           "timelines": {
             "artifact_count": 366,
-            "total_bytes": 101084087
+            "total_bytes": 101081292
           }
         },
         "largest_artifact": {
@@ -881,12 +881,12 @@
           "path": "partitions/timelines/exec-donald-j-trump.json"
         },
         "query_partition_count": 415,
-        "query_partition_total_bytes": 140710569,
-        "total_bytes": 146470038
+        "query_partition_total_bytes": 140710150,
+        "total_bytes": 146469001
       },
       "source": {
         "dataset_version": "seed-v1",
-        "manifest_sha256": "6c5b773c4fe316e1224842392a7f6e2c15dfcb79c058b1f5ce85c0b3cb4468ca"
+        "manifest_sha256": "10b45d9ab1f58d6b7cc2f727f3207e7911b9fcab762eeef654b0bf0b15e9f9e2"
       },
       "static_assets": {
         "asset_count": 439,
@@ -894,7 +894,7 @@
           "bytes": 4537247,
           "path": "data/partitions/timelines/exec-donald-j-trump.json"
         },
-        "total_bytes": 149266814
+        "total_bytes": 149265816
       }
     }
   ]
