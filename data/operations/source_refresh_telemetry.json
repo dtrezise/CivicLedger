@@ -73,11 +73,11 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
-    "p50": 654.0,
+    "p50": 663.0,
     "p95": 4551.0,
     "runs": [
       {
@@ -1249,6 +1249,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-11-28T18:18:43Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-11-29T19:28:52Z",
+        "duration_seconds": 2511.0,
+        "failure_count": 0,
+        "run_id": "46297060234-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-11-29T18:47:01Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1476,8 +1485,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 130,
-    "refresh_run_count": 130,
+    "measured_refresh_count": 131,
+    "refresh_run_count": 131,
     "source_failure_count": 36
   }
 }

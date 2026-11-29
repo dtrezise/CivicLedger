@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149265816,
+        "current": 149270204,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -87,14 +87,14 @@
       "bytes": 4537247,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149265816
+    "total_bytes": 149270204
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6035211
+      "total_bytes": 6036799
     },
     "market": {
       "candidate_bytes": 0,
@@ -112,12 +112,12 @@
       "candidate_bytes": 18603391,
       "candidate_count": 6,
       "partition_count": 366,
-      "total_bytes": 101081292
+      "total_bytes": 101084294
     }
   },
   "large_bootstrap_artifacts_kept_static": [
     {
-      "bytes": 2407008,
+      "bytes": 2407010,
       "path": "data/partitions/officials-index.json",
       "rationale": "Bootstrap artifact remains static; compact it before considering an R2 dependency for initial load."
     }
@@ -138,7 +138,7 @@
     "asset_count": 432,
     "bytes_removed": 21271602,
     "candidate_count": 7,
-    "remaining_total_bytes": 127994214
+    "remaining_total_bytes": 127998602
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 415,
-    "manifest_sha256": "10b45d9ab1f58d6b7cc2f727f3207e7911b9fcab762eeef654b0bf0b15e9f9e2"
+    "manifest_sha256": "56937e57bace99a3d02764ed523fbab86ceab3b311703fd4cee6647b3818ecf9"
   }
 }
