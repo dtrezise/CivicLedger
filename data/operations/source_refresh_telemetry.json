@@ -5,9 +5,9 @@
       "baseline_schema_version": "house-disclosure-index-v1",
       "baseline_summary_sha256": "a41c8f1355180c8aaf1ca23efb99c1c8cace62b1ede358c2f144dfae5ac66aff",
       "count_metric": "source_index_row_count",
-      "current_record_count": 41682,
+      "current_record_count": 41683,
       "current_schema_version": "house-disclosure-index-v1",
-      "current_summary_sha256": "e9e6cddd059fb859a6ca109b02fc8df58867f0990d21cfb894d2985450e1f1da",
+      "current_summary_sha256": "fce74e712dad1301019d20d3ed00cf046cb413e75ae9f5290a387d20f42505e9",
       "path": "data/disclosures/house_disclosure_index.json",
       "source_id": "house-disclosure-index",
       "status": "changed"
@@ -19,7 +19,7 @@
       "count_metric": "processed_document_count",
       "current_record_count": 7688,
       "current_schema_version": "house-ptr-transactions-manifest-v2",
-      "current_summary_sha256": "f940a406bb61780ca2eb13c2688592cc7a2735b06dfd7d5edc78d9b05f08e114",
+      "current_summary_sha256": "bc057a512158b7413ec84ca08ebd5e788d389528c920883344938fc3bc7155cb",
       "path": "data/disclosures/house_ptr_transactions.json",
       "source_id": "house-ptr-transactions",
       "status": "changed"
@@ -31,7 +31,7 @@
       "count_metric": "indexed_document_count",
       "current_record_count": 0,
       "current_schema_version": "judicial-disclosure-manifest-v1",
-      "current_summary_sha256": "0c530a8d4b64c4709c7b5faac1a634f6074f0f99d54ec53374df6734e2ee7458",
+      "current_summary_sha256": "805a940292fc0e55adb54633d899fb845b66441a954f94f29e43732aa920b08b",
       "path": "data/disclosures/judicial_disclosure_manifest.json",
       "source_id": "judicial-disclosure-manifest",
       "status": "changed"
@@ -73,7 +73,7 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
@@ -1267,6 +1267,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-11-30T23:29:15Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-12-02T08:11:35Z",
+        "duration_seconds": 360.0,
+        "failure_count": 0,
+        "run_id": "46838029586-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-12-02T08:05:35Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1494,8 +1503,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 132,
-    "refresh_run_count": 132,
+    "measured_refresh_count": 133,
+    "refresh_run_count": 133,
     "source_failure_count": 36
   }
 }
