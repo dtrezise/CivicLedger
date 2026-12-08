@@ -19,7 +19,7 @@
       "count_metric": "processed_document_count",
       "current_record_count": 7698,
       "current_schema_version": "house-ptr-transactions-manifest-v2",
-      "current_summary_sha256": "70d9161adb980ede40d24757faa094e1235e0562412f72c0b6d1d30fff1b7925",
+      "current_summary_sha256": "604365e56c0892efa0f58a1c70749b6f1d1f4af4ee94e66f2d897874392d02a9",
       "path": "data/disclosures/house_ptr_transactions.json",
       "source_id": "house-ptr-transactions",
       "status": "changed"
@@ -77,7 +77,7 @@
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
-    "p50": 654.0,
+    "p50": 663.0,
     "p95": 4551.0,
     "runs": [
       {
@@ -1285,6 +1285,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-12-07T23:54:53Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-12-08T22:10:54Z",
+        "duration_seconds": 691.0,
+        "failure_count": 0,
+        "run_id": "48171133779-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-12-08T21:59:23Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1512,8 +1521,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 134,
-    "refresh_run_count": 134,
+    "measured_refresh_count": 135,
+    "refresh_run_count": 135,
     "source_failure_count": 36
   }
 }
