@@ -1,6 +1,6 @@
 {
   "context_label": "Official House Clerk PTR parser previews. Every row remains review-gated and is not a reviewed public-production trade. Image-only filings are reported as OCR required.",
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-10",
   "latest_batch_failures": [],
   "schema_version": "house-ptr-transactions-manifest-v2",
   "source": {
@@ -11,15 +11,15 @@
   },
   "summary": {
     "action_counts": {
-      "BUY": 27721,
+      "BUY": 27746,
       "EXCHANGE": 552,
-      "SELL": 26977
+      "SELL": 26982
     },
     "asset_class_counts": {
       "crypto": 95,
-      "equity": 40514,
+      "equity": 40543,
       "etf": 1269,
-      "fixed_income": 6104,
+      "fixed_income": 6105,
       "mutual_fund": 124,
       "option": 762,
       "unknown": 6382
@@ -36,21 +36,21 @@
       "2023": 457,
       "2024": 449,
       "2025": 497,
-      "2026": 476
+      "2026": 489
     },
     "document_status_counts": {
-      "ocr_required": 2008,
-      "parser_preview": 5690
+      "ocr_required": 2016,
+      "parser_preview": 5695
     },
-    "duplicate_candidate_group_count": 1170,
-    "duplicate_candidate_transaction_count": 2492,
+    "duplicate_candidate_group_count": 1176,
+    "duplicate_candidate_transaction_count": 2504,
     "latest_batch_error_count": 0,
-    "latest_batch_selected_document_count": 0,
+    "latest_batch_selected_document_count": 13,
     "official_count": 302,
-    "parser_preview_transaction_count": 55250,
-    "processed_document_count": 7698,
+    "parser_preview_transaction_count": 55280,
+    "processed_document_count": 7711,
     "public_production_trade_count": 0,
-    "review_required_transaction_count": 55250,
+    "review_required_transaction_count": 55280,
     "withheld_unrecognized_amount_row_count": 195
   },
   "year_partitions": {
@@ -61,7 +61,7 @@
       "path": "data/disclosures/house_ptr/2015.json",
       "processed_document_count": 720,
       "public_production_trade_count": 0,
-      "sha256": "2c7b0d9bb042ebf524245b55eb6f909cfa6a13ae89c6e6b02e2b62022bec7045"
+      "sha256": "a10effe620692c6bb68ac87d88ed45e53c474f78bfbe630ccf404e3620ed1558"
     },
     "2016": {
       "bytes": 6080108,
@@ -70,7 +70,7 @@
       "path": "data/disclosures/house_ptr/2016.json",
       "processed_document_count": 765,
       "public_production_trade_count": 0,
-      "sha256": "96156f773060eb6ba9dcc7ab6ce24c2a60bf1e4b33373cdfea4414e6b5c23b8f"
+      "sha256": "77a6b32af71cef53444b0539dece1d91a00e0970c3a7b99b567d0c2fb2b00d62"
     },
     "2017": {
       "bytes": 6018841,
@@ -79,7 +79,7 @@
       "path": "data/disclosures/house_ptr/2017.json",
       "processed_document_count": 800,
       "public_production_trade_count": 0,
-      "sha256": "aeeee0398ffa6e86c52a9e59b4488cbeb56197c58aae46290243a7f1699175ee"
+      "sha256": "3636c4e87ea220058be8c7c6ed30a4cc3c86f60ccf5a8c720b28ef04b1f3e467"
     },
     "2018": {
       "bytes": 6574108,
@@ -88,7 +88,7 @@
       "path": "data/disclosures/house_ptr/2018.json",
       "processed_document_count": 830,
       "public_production_trade_count": 0,
-      "sha256": "fc160a86c25b3ba94795ce0a9fa5c24b3142c9d41b3d65f91653f132a69f5c68"
+      "sha256": "53e53b60fd21ee72047c0f5c09c1b80c346392d4dc4070963295d535aa68196f"
     },
     "2019": {
       "bytes": 7496624,
@@ -97,7 +97,7 @@
       "path": "data/disclosures/house_ptr/2019.json",
       "processed_document_count": 681,
       "public_production_trade_count": 0,
-      "sha256": "b4d3dbd7904ebca33839ad13f3d6f2aefdb91082e66ebcb0ec26091f67b1b24e"
+      "sha256": "3968fcc5b085c48d008eb80689531a92b90d800ee993e7d885e68abc519f4503"
     },
     "2020": {
       "bytes": 9793319,
@@ -106,7 +106,7 @@
       "path": "data/disclosures/house_ptr/2020.json",
       "processed_document_count": 732,
       "public_production_trade_count": 0,
-      "sha256": "914aea457cd1287264b63fd092530b6e18665c0d8a7ffba8d4d048b1bca30c88"
+      "sha256": "6b53cb78bd3d026f5f071dce9a9700cc92ed4b1762db57955e9c78f3a60696d1"
     },
     "2021": {
       "bytes": 7312091,
@@ -115,7 +115,7 @@
       "path": "data/disclosures/house_ptr/2021.json",
       "processed_document_count": 668,
       "public_production_trade_count": 0,
-      "sha256": "c4f1502f36c35265b5c0b5292e7667c98c5e8d20c98576a87d23997b3994b1b7"
+      "sha256": "5bcfdbcd916eb4e4e5a62d214550a63d03c955da648d83b9d39416db6359f14a"
     },
     "2022": {
       "bytes": 5202670,
@@ -124,7 +124,7 @@
       "path": "data/disclosures/house_ptr/2022.json",
       "processed_document_count": 623,
       "public_production_trade_count": 0,
-      "sha256": "394447ecc90bcff814b9456ac604abc8b7cb2aabfba9a375759c95a37338c1f3"
+      "sha256": "f641c55a41b3f4db4c45e28395d6e7b84191429e3cd9318a06603170c6bcbf44"
     },
     "2023": {
       "bytes": 5621080,
@@ -133,7 +133,7 @@
       "path": "data/disclosures/house_ptr/2023.json",
       "processed_document_count": 457,
       "public_production_trade_count": 0,
-      "sha256": "0db30efef281e840f32b50a45a181dd6059a24afb18afee79de51aed6cb0e9c2"
+      "sha256": "11b5bfed9fa2baf18ca6d08c97bbfb5a8944a44be5e3080e797ae8bf7dbd921b"
     },
     "2024": {
       "bytes": 3890270,
@@ -142,7 +142,7 @@
       "path": "data/disclosures/house_ptr/2024.json",
       "processed_document_count": 449,
       "public_production_trade_count": 0,
-      "sha256": "b675484378a5fd0141dd4bec12c4eba20a9b9e7470a83647be663b66ebd13038"
+      "sha256": "727638f2afbcb70266362fa836f1c4d109149b709fea43509b12a31cd88cd8d8"
     },
     "2025": {
       "bytes": 9627883,
@@ -151,16 +151,16 @@
       "path": "data/disclosures/house_ptr/2025.json",
       "processed_document_count": 497,
       "public_production_trade_count": 0,
-      "sha256": "c4835f9740a6bb99727394af2a9492ac35271340b613332749419afd9aeb29e6"
+      "sha256": "b5932f95703999118be24dd1a0039e6af466f7fc68d75dba79bd298df147f46a"
     },
     "2026": {
-      "bytes": 5746606,
-      "official_count": 101,
-      "parser_preview_transaction_count": 4045,
+      "bytes": 5817522,
+      "official_count": 102,
+      "parser_preview_transaction_count": 4075,
       "path": "data/disclosures/house_ptr/2026.json",
-      "processed_document_count": 476,
+      "processed_document_count": 489,
       "public_production_trade_count": 0,
-      "sha256": "5a8200122a525e3d0e7eeced9d1f4247ad07054d4b06d3544844f1607a6a0e21"
+      "sha256": "def4f9422885f42963242bbb3eea06e44c89320799c7138cd72e3bdac438bfc5"
     }
   }
 }
