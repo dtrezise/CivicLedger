@@ -1,42 +1,9 @@
 {
   "context_label": "Official-source OCR evidence requiring human review. OCR text is not a reviewed transaction record.",
   "failures": [],
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "ocr_engine": "tesseract 5.5.0",
   "records": [
-    {
-      "chamber": "House",
-      "character_count": 1299,
-      "document_id": "house-ptr-2026-9115762",
-      "field_label_confidence": {
-        "amount": 0.7135,
-        "asset": 0.7135,
-        "notification_date": 0.7135,
-        "owner": 0.0,
-        "transaction_date": 0.7135,
-        "transaction_type": 0.4757
-      },
-      "filing_date": "2026-04-21",
-      "human_review_required": true,
-      "mean_layout_confidence": 0.8333,
-      "mean_ocr_confidence": 0.7135,
-      "mean_page_quality_score": 73.84,
-      "mean_review_quality_score": 0.7384,
-      "minimum_page_quality_score": 73.84,
-      "official_id": "congress:R000395",
-      "official_name": "Harold Rogers",
-      "page_count": 1,
-      "page_review_status_counts": {
-        "usable_ocr_review_required": 1
-      },
-      "processing_status": "ocr_complete_review_required",
-      "readable_page_count": 1,
-      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9115762.json",
-      "result_sha256": "ce9ebbb88ea0f7a792e20c5e519eb1fa9811bcfc59e3d1d8b263e8a9e7184f08",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115762.pdf",
-      "transaction_rows_created": 0,
-      "word_count": 233
-    },
     {
       "chamber": "House",
       "character_count": 6678,
@@ -1676,6 +1643,40 @@
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
       "transaction_rows_created": 0,
       "word_count": 224
+    },
+    {
+      "chamber": "House",
+      "character_count": 46413,
+      "document_id": "house-ptr-2026-9116437",
+      "field_label_confidence": {
+        "amount": 0.1777,
+        "asset": 0.2042,
+        "notification_date": 0.0329,
+        "owner": 0.0,
+        "transaction_date": 0.1783,
+        "transaction_type": 0.1709
+      },
+      "filing_date": "2026-12-10",
+      "human_review_required": true,
+      "mean_layout_confidence": 0.7668,
+      "mean_ocr_confidence": 0.5166,
+      "mean_page_quality_score": 47.63,
+      "mean_review_quality_score": 0.4763,
+      "minimum_page_quality_score": 30.87,
+      "official_id": "congress:K000389",
+      "official_name": "Ro Khanna",
+      "page_count": 28,
+      "page_review_status_counts": {
+        "low_quality_ocr_review_required": 27,
+        "usable_ocr_review_required": 1
+      },
+      "processing_status": "ocr_partial_review_required",
+      "readable_page_count": 1,
+      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9116437.json",
+      "result_sha256": "b68abc91517a327f17c5042d38321bf57c8f91ea4c82e2f8637dee6886283076",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+      "transaction_rows_created": 0,
+      "word_count": 5326
     }
   ],
   "schema_version": "disclosure-ocr-results-manifest-v2",
@@ -1692,18 +1693,18 @@
     },
     "failed_document_count": 0,
     "human_review_required_document_count": 50,
-    "ocr_character_count": 635121,
-    "ocr_word_count": 69003,
+    "ocr_character_count": 680235,
+    "ocr_word_count": 74096,
     "page_review_status_counts": {
       "high_quality_ocr_review_required": 1,
-      "low_quality_ocr_review_required": 241,
+      "low_quality_ocr_review_required": 268,
       "usable_ocr_review_required": 38
     },
-    "processed_page_count": 280,
+    "processed_page_count": 307,
     "processing_status_counts": {
-      "ocr_complete_review_required": 14,
+      "ocr_complete_review_required": 13,
       "ocr_low_quality_review_required": 13,
-      "ocr_partial_review_required": 23
+      "ocr_partial_review_required": 24
     },
     "quality_dimensions": [
       "page_ocr_confidence",

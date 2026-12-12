@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149562739,
+        "current": 149597790,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -87,37 +87,37 @@
       "bytes": 4537245,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149562739
+    "total_bytes": 149597790
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6036237
+      "total_bytes": 6038783
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30275898
+      "total_bytes": 30281275
     },
     "roles": {
       "candidate_bytes": 2668761,
       "candidate_count": 1,
       "partition_count": 3,
-      "total_bytes": 3375419
+      "total_bytes": 3376187
     },
     "timelines": {
       "candidate_bytes": 18603392,
       "candidate_count": 6,
       "partition_count": 366,
-      "total_bytes": 101311512
+      "total_bytes": 101336015
     }
   },
   "large_bootstrap_artifacts_kept_static": [
     {
-      "bytes": 2415463,
+      "bytes": 2416702,
       "path": "data/partitions/officials-index.json",
       "rationale": "Bootstrap artifact remains static; compact it before considering an R2 dependency for initial load."
     }
@@ -138,7 +138,7 @@
     "asset_count": 432,
     "bytes_removed": 21272153,
     "candidate_count": 7,
-    "remaining_total_bytes": 128290586
+    "remaining_total_bytes": 128325637
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 415,
-    "manifest_sha256": "f5c48f7d8802e2bfeacd0bd7ac845529878cc700f272b7353ddc5aafa057ecc5"
+    "manifest_sha256": "2ac6952f0154ef165a560aae06c0c50d0d9d7ce3e880a8c4109fed598d0082e8"
   }
 }

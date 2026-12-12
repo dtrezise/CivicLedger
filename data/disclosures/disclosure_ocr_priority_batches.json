@@ -1,10 +1,34 @@
 {
   "batches": [
     {
-      "backlog_document_count": 2016,
-      "batch_id": "house-ocr-highest-confidence-2026-12-11",
+      "backlog_document_count": 2017,
+      "batch_id": "house-ocr-highest-confidence-2026-12-12",
       "batch_status": "ready_for_ocr_processing",
       "candidates": [
+        {
+          "chamber": "House",
+          "document_id": "house-ptr-2026-9116437",
+          "eligibility_checks": {
+            "filer_identity_deterministically_matched": true,
+            "official_source_url": true,
+            "source_file_sha256_present": true,
+            "source_page_count_present": true
+          },
+          "eligible_for_ocr_batch": true,
+          "filing_date": "2026-12-10",
+          "ocr_content_present": false,
+          "official_id": "congress:K000389",
+          "official_name": "Ro Khanna",
+          "priority_score": 100,
+          "priority_tier": "highest_confidence",
+          "processing_status": "metadata_prioritized_ocr_not_run",
+          "source_byte_count": 610736,
+          "source_file_sha256": "51bce07ca74763bc7ea3d5c1d455fab5991c3948611eeea02d6c415c94e31b73",
+          "source_id": "house-financial-disclosure",
+          "source_page_count": 28,
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+          "transaction_rows_created": 0
+        },
         {
           "chamber": "House",
           "document_id": "house-ptr-2026-9116421",
@@ -1180,47 +1204,23 @@
           "source_page_count": 4,
           "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115820.pdf",
           "transaction_rows_created": 0
-        },
-        {
-          "chamber": "House",
-          "document_id": "house-ptr-2026-9115762",
-          "eligibility_checks": {
-            "filer_identity_deterministically_matched": true,
-            "official_source_url": true,
-            "source_file_sha256_present": true,
-            "source_page_count_present": true
-          },
-          "eligible_for_ocr_batch": true,
-          "filing_date": "2026-04-21",
-          "ocr_content_present": false,
-          "official_id": "congress:R000395",
-          "official_name": "Harold Rogers",
-          "priority_score": 100,
-          "priority_tier": "highest_confidence",
-          "processing_status": "metadata_prioritized_ocr_not_run",
-          "source_byte_count": 23772,
-          "source_file_sha256": "0f8693b3d1df1b5620ca75a7cfcd8ec1150e3cc22a264afd81f614756e72fc3b",
-          "source_id": "house-financial-disclosure",
-          "source_page_count": 1,
-          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115762.pdf",
-          "transaction_rows_created": 0
         }
       ],
       "chamber": "House",
-      "eligible_document_count": 2016,
+      "eligible_document_count": 2017,
       "priority_tier_counts": {
-        "highest_confidence": 2016
+        "highest_confidence": 2017
       },
       "processing_boundary": "metadata_only_no_ocr_content_generated",
-      "remaining_eligible_document_count": 1966,
+      "remaining_eligible_document_count": 1967,
       "selected_document_count": 50,
-      "selected_document_id_sha256": "7b4c43b1ec1613f7b49768b3e52d9981c6c19a81120d746c342334de71354ab7",
-      "selected_source_byte_count": 7391262,
-      "selected_source_page_count": 280
+      "selected_document_id_sha256": "212aa06d3c684c838a78871b9407916b663c323d24fef8f0bd642c6d00925754",
+      "selected_source_byte_count": 7978226,
+      "selected_source_page_count": 307
     },
     {
       "backlog_document_count": 587,
-      "batch_id": "senate-ocr-highest-confidence-2026-12-11",
+      "batch_id": "senate-ocr-highest-confidence-2026-12-12",
       "batch_status": "ready_for_ocr_processing",
       "candidates": [],
       "chamber": "Senate",
@@ -1237,7 +1237,7 @@
     }
   ],
   "context_label": "Deterministic metadata-only priority batches for official image disclosures. No OCR text or transaction content is inferred or fabricated.",
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "priority_policy": {
     "batch_size_per_chamber": 50,
     "house_evidence": [
@@ -1261,12 +1261,12 @@
   },
   "schema_version": "disclosure-ocr-priority-batches-v1",
   "summary": {
-    "backlog_document_count": 2603,
-    "eligible_document_count": 2016,
+    "backlog_document_count": 2604,
+    "eligible_document_count": 2017,
     "ocr_content_record_count": 0,
     "selected_document_count": 50,
-    "selected_source_byte_count": 7391262,
-    "selected_source_page_count": 280,
+    "selected_source_byte_count": 7978226,
+    "selected_source_page_count": 307,
     "transaction_rows_created": 0
   }
 }
