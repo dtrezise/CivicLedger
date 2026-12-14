@@ -5,9 +5,9 @@
       "baseline_schema_version": "house-disclosure-index-v1",
       "baseline_summary_sha256": "a41c8f1355180c8aaf1ca23efb99c1c8cace62b1ede358c2f144dfae5ac66aff",
       "count_metric": "source_index_row_count",
-      "current_record_count": 41727,
+      "current_record_count": 48615,
       "current_schema_version": "house-disclosure-index-v1",
-      "current_summary_sha256": "5d6d074586bd442028afbe4376648432d506b3932cbf104b2746ce800dccef51",
+      "current_summary_sha256": "7d468634830dba642c698673aa43722d5bf3d929dc2f1c6d56be05649c36d52e",
       "path": "data/disclosures/house_disclosure_index.json",
       "source_id": "house-disclosure-index",
       "status": "changed"
@@ -19,7 +19,7 @@
       "count_metric": "processed_document_count",
       "current_record_count": 7714,
       "current_schema_version": "house-ptr-transactions-manifest-v2",
-      "current_summary_sha256": "4c59f3d79df8b22107f0179b268fe202845c6fdf3b7e5767247b4a705faa20b8",
+      "current_summary_sha256": "7f29aa817d46014c506c745c0770d5035b1d8f1627f4c634eb86c6331e3a07d1",
       "path": "data/disclosures/house_ptr_transactions.json",
       "source_id": "house-ptr-transactions",
       "status": "changed"
@@ -73,7 +73,7 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-14",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
@@ -1321,6 +1321,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-12-12T03:30:29Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-12-14T02:12:19Z",
+        "duration_seconds": 597.0,
+        "failure_count": 0,
+        "run_id": "49195515175-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-12-14T02:02:22Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1548,8 +1557,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 138,
-    "refresh_run_count": 138,
+    "measured_refresh_count": 139,
+    "refresh_run_count": 139,
     "source_failure_count": 36
   }
 }
