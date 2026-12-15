@@ -1012,27 +1012,27 @@
     {
       "delta_from_previous_week": {
         "declared_artifact_count": 0,
-        "public_artifact_bytes": 1643,
+        "public_artifact_bytes": -20008,
         "query_partition_count": 0,
-        "static_asset_bytes": 1682,
+        "static_asset_bytes": -20008,
         "static_asset_count": 0
       },
       "iso_week": "2026-W51",
-      "observed_on": "2026-12-14",
+      "observed_on": "2026-12-15",
       "public_artifacts": {
         "declared_artifact_count": 422,
         "groups": {
           "bootstrap": {
             "artifact_count": 7,
-            "total_bytes": 5768809
+            "total_bytes": 5766505
           },
           "events": {
             "artifact_count": 18,
-            "total_bytes": 6038961
+            "total_bytes": 6023194
           },
           "market": {
             "artifact_count": 28,
-            "total_bytes": 30281520
+            "total_bytes": 30288737
           },
           "roles": {
             "artifact_count": 3,
@@ -1040,29 +1040,29 @@
           },
           "timelines": {
             "artifact_count": 366,
-            "total_bytes": 101337178
+            "total_bytes": 101326381
           }
         },
         "largest_artifact": {
-          "bytes": 4537245,
+          "bytes": 4537243,
           "group": "timelines",
           "path": "partitions/timelines/exec-donald-j-trump.json"
         },
         "query_partition_count": 415,
-        "query_partition_total_bytes": 141033846,
-        "total_bytes": 146802655
+        "query_partition_total_bytes": 141014499,
+        "total_bytes": 146781004
       },
       "source": {
         "dataset_version": "seed-v1",
-        "manifest_sha256": "dde288a6eae1ba0a46800f7802e845cc12165108c903c89bbf2c4a8fd91a137e"
+        "manifest_sha256": "fc5fe67f987262e16eb88791ba8bd39aac5e709536044496d38c9e80f6d1932f"
       },
       "static_assets": {
         "asset_count": 439,
         "largest_asset": {
-          "bytes": 4537245,
+          "bytes": 4537243,
           "path": "data/partitions/timelines/exec-donald-j-trump.json"
         },
-        "total_bytes": 149599472
+        "total_bytes": 149577782
       }
     }
   ]
