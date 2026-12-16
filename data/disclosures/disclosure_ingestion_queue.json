@@ -25669,6 +25669,35 @@
       "branch": "Judicial",
       "chamber": null,
       "congress_number": null,
+      "court": "U.S. Court of Appeals for the Eighth Circuit",
+      "district": null,
+      "expected_forms": [
+        "Judicial Financial Disclosure Report",
+        "AO 10-T Periodic Transaction Report"
+      ],
+      "full_name": "James Cody Hiland",
+      "indexed_document_count": 0,
+      "office": "Judge, U.S. Court of Appeals for the Eighth Circuit",
+      "official_id": "fjc:james-cody-hiland",
+      "presidential_term": "trump-47",
+      "priority": "high_current_official",
+      "promotion_status": "raw_document_required",
+      "queue_id": "judicial-financial-disclosure:fjc:james-cody-hiland:trump-47:article_iii_judge",
+      "retrieval_mode": "official_judicial_acknowledged_request",
+      "review_required": true,
+      "role_category": "article_iii_judge",
+      "role_title": "Judge, U.S. Court of Appeals for the Eighth Circuit",
+      "source_id": "judicial-financial-disclosure",
+      "source_status": "metadata_only_requester_governed",
+      "source_url": "https://www.fjc.gov/sites/default/files/history/federal-judicial-service.csv",
+      "state": null
+    },
+    {
+      "absence_inference_allowed": false,
+      "agency": null,
+      "branch": "Judicial",
+      "chamber": null,
+      "congress_number": null,
       "court": "U.S. District Court for the Northern District of Mississippi",
       "district": null,
       "expected_forms": [
@@ -56953,35 +56982,6 @@
       "source_status": "source_search_required",
       "source_url": "https://api.congress.gov/v3/member/C001047?format=json",
       "state": "WV"
-    },
-    {
-      "absence_inference_allowed": false,
-      "agency": "United States Congress",
-      "branch": "Legislative",
-      "chamber": "Senate",
-      "congress_number": 118,
-      "court": null,
-      "district": null,
-      "expected_forms": [
-        "Annual Financial Disclosure",
-        "Periodic Transaction Report"
-      ],
-      "full_name": "Sherrod Brown",
-      "indexed_document_count": 0,
-      "office": "U.S. Senator",
-      "official_id": "congress:B000944",
-      "presidential_term": "biden-46",
-      "priority": "historical_backfill",
-      "promotion_status": "raw_document_required",
-      "queue_id": "senate-public-financial-disclosure:congress:B000944:biden-46:Senate:118:senator",
-      "retrieval_mode": "official_senate_acknowledged_search",
-      "review_required": true,
-      "role_category": "senator",
-      "role_title": "U.S. Senator",
-      "source_id": "senate-public-financial-disclosure",
-      "source_status": "source_search_required",
-      "source_url": "https://api.congress.gov/v3/member/B000944?format=json",
-      "state": "OH"
     },
     {
       "absence_inference_allowed": false,
@@ -169391,6 +169391,35 @@
       "absence_inference_allowed": false,
       "agency": "United States Congress",
       "branch": "Legislative",
+      "chamber": "Senate",
+      "congress_number": 119,
+      "court": null,
+      "district": null,
+      "expected_forms": [
+        "Annual Financial Disclosure",
+        "Periodic Transaction Report"
+      ],
+      "full_name": "Sherrod Brown",
+      "indexed_document_count": 0,
+      "office": "U.S. Senator",
+      "official_id": "congress:B000944",
+      "presidential_term": "trump-47",
+      "priority": "high_current_official",
+      "promotion_status": "raw_document_required",
+      "queue_id": "senate-public-financial-disclosure:congress:B000944:trump-47:Senate:119:senator",
+      "retrieval_mode": "official_senate_acknowledged_search",
+      "review_required": true,
+      "role_category": "senator",
+      "role_title": "U.S. Senator",
+      "source_id": "senate-public-financial-disclosure",
+      "source_status": "source_search_required",
+      "source_url": "https://api.congress.gov/v3/member/B000944?format=json",
+      "state": "OH"
+    },
+    {
+      "absence_inference_allowed": false,
+      "agency": "United States Congress",
+      "branch": "Legislative",
       "chamber": "House",
       "congress_number": 119,
       "court": null,
@@ -171568,7 +171597,7 @@
   "summary": {
     "counts_by_branch": {
       "Executive": 74,
-      "Judicial": 852,
+      "Judicial": 853,
       "Legislative": 4991
     },
     "counts_by_congress": {
@@ -171579,29 +171608,29 @@
       "115": 561,
       "116": 550,
       "117": 557,
-      "118": 554,
-      "119": 556
+      "118": 553,
+      "119": 557
     },
     "counts_by_priority": {
-      "high_current_official": 1369,
-      "historical_backfill": 4545,
+      "high_current_official": 1371,
+      "historical_backfill": 4544,
       "presidential_baseline": 3
     },
     "counts_by_source": {
       "house-financial-disclosure": 4062,
-      "judicial-financial-disclosure": 852,
+      "judicial-financial-disclosure": 853,
       "oge-individual-disclosures": 74,
       "senate-public-financial-disclosure": 929
     },
     "counts_by_term": {
-      "biden-46": 1369,
+      "biden-46": 1368,
       "obama-44": 2559,
       "trump-45": 1364,
-      "trump-47": 625
+      "trump-47": 627
     },
-    "current_or_current_term_queue_item_count": 1369,
+    "current_or_current_term_queue_item_count": 1371,
     "indexed_document_reference_count": 30,
-    "queue_item_count": 5917,
-    "unique_official_count": 2181
+    "queue_item_count": 5918,
+    "unique_official_count": 2182
   }
 }

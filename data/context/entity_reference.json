@@ -27442,7 +27442,7 @@
     }
   ],
   "context_label": "Canonical entity reference compiled from source-backed CivicLedger context. Unresolved or ambiguous labels are retained for review; no identifier, ownership relationship, or effective date is inferred.",
-  "dataset_hash": "1fa0e0852218938656eab8195c89a77f71a686d62dd5da03e7f5851b1b435f6a",
+  "dataset_hash": "1fa50b8bbb1938bffabca5b7fc3d2e05c848132b38bd360f58a3975af465db8a",
   "generated_at": "2026-12-16",
   "methodology": {
     "identity_resolution": "Deterministic exact matching on SEC CIK, source entity ID, unique supported ticker, or exact normalized issuer name. Fuzzy matching is disabled.",
@@ -140683,7 +140683,7 @@
           "confidence": 1.0,
           "id": "77fca015-8142-5f80-ba09-8f8bfaacf30c",
           "normalized_alias": "tesla inc common stock tsla st",
-          "occurrence_count": 82,
+          "occurrence_count": 83,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -140691,7 +140691,7 @@
               "source_record_id": "house-ptr-2024-20024461-row-0036"
             }
           ],
-          "record_hash": "961b2bbd4f7ddc41c74850c1b1750227686d77e0a6e9faa4deced2c22a765815",
+          "record_hash": "71faff7b45ac41a98c8894e345d43f1a59f9a46735c7e77e5f26333ce3c13a12",
           "sample_transaction_ids": [
             "house-ptr-2024-20024461-row-0036",
             "house-ptr-2024-20024801-row-0032",
@@ -140919,7 +140919,7 @@
       },
       "normalized_name": "tesla inc",
       "organization_type": "company",
-      "record_hash": "1f2130d980be44d40eaf42ba5e2ae08150baff994d4fde41822bba35f271bce7",
+      "record_hash": "d3fd663601262f1b6245af4d40bd2cf6f9734ba63847d6ab885d9d2a04876b41",
       "sector_assignments": [
         {
           "confidence": 0.9,
@@ -170202,7 +170202,7 @@
           "confidence": 1.0,
           "id": "801585a4-d251-5194-9607-d57646ed3b07",
           "normalized_alias": "nvidia corporation common stock nvda st",
-          "occurrence_count": 160,
+          "occurrence_count": 163,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -170210,7 +170210,7 @@
               "source_record_id": "house-ptr-2024-20024271-row-0001"
             }
           ],
-          "record_hash": "0904d1f819db9fb62336f396020a7404f62495f68797b727d32db5159e16fe7d",
+          "record_hash": "2ca695f0869fa23d01884da43a5772be8d32212a9024cb3da3bc8e4cc152e374",
           "sample_transaction_ids": [
             "house-ptr-2024-20024271-row-0001",
             "house-ptr-2024-20024612-row-0037",
@@ -170847,7 +170847,7 @@
       },
       "normalized_name": "nvidia corporation",
       "organization_type": "company",
-      "record_hash": "5e806cc0ddb2a2cb4e58da9b5f7ff34afcb671ea6130bc170c720af2f2293b3a",
+      "record_hash": "047d44613b6204e5779a68c5b531da41b5088e31d3182baa17ee91589993fcba",
       "sector_assignments": [
         {
           "confidence": 0.9,
@@ -181669,7 +181669,7 @@
           "confidence": 1.0,
           "id": "20c3b419-3876-528a-9e43-c89b6a9acf67",
           "normalized_alias": "microsoft corporation common stock msft op",
-          "occurrence_count": 50,
+          "occurrence_count": 57,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -181677,7 +181677,7 @@
               "source_record_id": "house-ptr-2024-20024612-row-0018"
             }
           ],
-          "record_hash": "4edd2ebed9a01260f3265a26c4ca242f53d1e8b71a667a445c74b5623dde233b",
+          "record_hash": "76f28b2ccf3bf1a691a1adcdb3ab96ae79fd86fa2a0b7bf6c2a39db375d2e5e8",
           "sample_transaction_ids": [
             "house-ptr-2024-20024612-row-0018",
             "house-ptr-2024-20024612-row-0019",
@@ -184082,7 +184082,7 @@
           "confidence": 1.0,
           "id": "c3df700e-a9ad-5e8f-b845-b19005181e07",
           "normalized_alias": "microsoft corporation common stock msft st",
-          "occurrence_count": 173,
+          "occurrence_count": 175,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -184090,7 +184090,7 @@
               "source_record_id": "house-ptr-2024-20024375-row-0003"
             }
           ],
-          "record_hash": "3b42c2133609d230f1d0b52310f04e38db567c0f45b99b929ab1124720987f8d",
+          "record_hash": "618459b405548683395c2cccc852e999821beaaf4a9831618a07a86591e033f3",
           "sample_transaction_ids": [
             "house-ptr-2024-20024375-row-0003",
             "house-ptr-2024-20024461-row-0023",
@@ -185081,7 +185081,7 @@
       },
       "normalized_name": "microsoft corporation",
       "organization_type": "company",
-      "record_hash": "aaf92db39e83f770754ad74d6bb7b17daa3817308d3780f61546984a41839678",
+      "record_hash": "e7f0c10261c0b43e8a20b9ea169b6110d2ec79aa05401a2fd48ca9dfa6af36db",
       "sector_assignments": [
         {
           "confidence": 0.9,
@@ -295522,23 +295522,6 @@
       "ticker": "ACN"
     },
     {
-      "id": "047f7e97-e719-5d9f-b06a-dbf2d1ecda95",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "compass inc class a common stock comp st",
-      "observed_label": "Compass, Inc. Class A Common Stock (COMP) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "169ecfbec9d6009a0e2e95d4c5cce560a381ad8512a92f337f799b56b733dd35",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035190-row-0014"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "COMP"
-    },
-    {
       "id": "04818943-d42d-5b8e-9ea6-d14de1ba5b02",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "nordstrom inc jwn st filing status new",
@@ -296765,6 +296748,25 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "HEI.A"
+    },
+    {
+      "evidence_record_id": "sec-issuer-alias:0001670592:YETI",
+      "id": "071b94e3-14af-58b4-84e0-8b1fbde0be11",
+      "issue_type": "unsupported_sec_alias_label",
+      "normalized_label": "yeti holdings inc common stock yeti st",
+      "observed_label": "YETI Holdings, Inc. Common Stock (YETI) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "d55bf394ec0338bdba9f9d77fea0999c9b6a006de5a77bb7ef95079d072ced3b",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035622-row-0056",
+        "house-ptr-2026-20038026-row-0080"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "YETI"
     },
     {
       "id": "07253d63-d74f-506b-838a-925013649368",
@@ -300185,6 +300187,23 @@
       "ticker": "PPC"
     },
     {
+      "id": "0d0b02ee-bc7d-5486-b32d-4acddaf90664",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "skydance corporation class b common stock skyd st",
+      "observed_label": "Skydance Corporation Class B Common Stock (SKYD) [ST]",
+      "occurrence_count": 1,
+      "record_hash": "3a73698d54758662afdf60b000d9b7861a2c69a0e59171a888a61269795a9250",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20038026-row-0063"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "SKYD"
+    },
+    {
       "id": "0d0d9ebb-12fe-52bc-a321-71f29a72b3d7",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "masimo corporation common stock masi st",
@@ -303477,6 +303496,32 @@
       "ticker": "BABA"
     },
     {
+      "id": "12f47da2-3c5e-5d3f-8216-df6e47c371c8",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "wells fargo company common stock wfc st",
+      "observed_label": "Wells Fargo & Company Common Stock (WFC) [ST]",
+      "occurrence_count": 21,
+      "record_hash": "58a2eeaa8bd279f57ff52f2b40c6cfcd16e87537382f55cc98c538ae7d0ec80c",
+      "sample_transaction_ids": [
+        "house-ptr-2024-20025719-row-0147",
+        "house-ptr-2024-20025799-row-0122",
+        "house-ptr-2025-20026756-row-0011",
+        "house-ptr-2025-20027936-row-0048",
+        "house-ptr-2025-20029038-row-0111",
+        "house-ptr-2025-20030387-row-0287",
+        "house-ptr-2025-20030551-row-0013",
+        "house-ptr-2025-20032066-row-0060",
+        "house-ptr-2025-20032070-row-0227",
+        "house-ptr-2025-20032070-row-0228"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "WFC"
+    },
+    {
       "id": "12f5bc7a-dd49-5063-b21c-84cb7fdb2af3",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "discover financial services dfs filing status new subholding of judith s clark irrevocable trust",
@@ -305297,6 +305342,23 @@
       "ticker": "PYCR"
     },
     {
+      "id": "164a8719-026f-5952-837f-20e5a154f2eb",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "pbt land and minerals inc class a common stock pbt st",
+      "observed_label": "PBT Land and Minerals, Inc. Class A Common Stock (PBT) [ST]",
+      "occurrence_count": 1,
+      "record_hash": "b5f4cf64f694160ef8c252aacedb174d94909ef55a58f5286d92ae863c9415b8",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20038026-row-0058"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "PBT"
+    },
+    {
       "id": "164c9c42-2b0a-5dfd-9101-5744a39b9a2e",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "cochlear ord plc a 0 10 par unsponsored adr cheoy st",
@@ -305557,26 +305619,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "WBS"
-    },
-    {
-      "evidence_record_id": "sec-issuer-alias:0001145197:PODD",
-      "id": "16955c46-5e47-522b-88a6-d2a88f424cdc",
-      "issue_type": "unsupported_sec_alias_label",
-      "normalized_label": "insulet corporation common stock podd st",
-      "observed_label": "Insulet Corporation - Common Stock (PODD) [ST]",
-      "occurrence_count": 3,
-      "record_hash": "de7e6bdd6ec3a6fb7a7eb2d53d3a227a3a364b75422df074875d035bab989ba1",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035390-row-0029",
-        "house-ptr-2026-20035622-row-0027",
-        "house-ptr-2026-20035788-row-0030"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "PODD"
     },
     {
       "id": "1696fc82-78c6-56af-bb32-b85655e31184",
@@ -308806,6 +308848,25 @@
       "ticker": "TOLLX"
     },
     {
+      "id": "1c7baf6d-5b18-544f-a922-b8050b51df24",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "deutsche bank ag common stock db st",
+      "observed_label": "Deutsche Bank AG Common Stock (DB) [ST]",
+      "occurrence_count": 3,
+      "record_hash": "bac740d5e568fb4804876880618f9aa393620adc2ad411c5c0a53619c762f4d2",
+      "sample_transaction_ids": [
+        "house-ptr-2025-20030146-row-0036",
+        "house-ptr-2025-20030332-row-0038",
+        "house-ptr-2026-20038026-row-0031"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "DB"
+    },
+    {
       "id": "1c84965a-e3fc-57ab-84a6-5cb31a09c637",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "royal kpn n v kkpny st",
@@ -308929,6 +308990,25 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "HW"
+    },
+    {
+      "id": "1cb0c880-6cf3-5424-8c83-cd88089da20b",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "ceco environmental corp common stock ceco st",
+      "observed_label": "CECO Environmental Corp. - Common Stock (CECO) [ST]",
+      "occurrence_count": 3,
+      "record_hash": "8c931f0030a881544464b1f3cb1973163a408d15019b688f9ed4635f06ca15ae",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20034906-row-0018",
+        "house-ptr-2026-20035390-row-0011",
+        "house-ptr-2026-20038026-row-0019"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "CECO"
     },
     {
       "evidence_record_id": "sec-issuer-alias:0001324424:EXPE",
@@ -309161,24 +309241,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "TEL"
-    },
-    {
-      "evidence_record_id": "sec-issuer-alias:0001564708:NWS",
-      "id": "1d065c54-6fb9-5558-86d8-e039ed5a8ad7",
-      "issue_type": "unsupported_sec_alias_label",
-      "normalized_label": "news corporation class b common stock nws st",
-      "observed_label": "News Corporation - Class B Common Stock (NWS) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "f10750338e3f4c1c802ab20fb493327e7b8f04d621986a462a9b32260ada4961",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20034500-row-0060"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "NWS"
     },
     {
       "id": "1d1118d8-dbd6-564a-a8f3-5d5ccb937a1f",
@@ -309421,6 +309483,24 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "DM"
+    },
+    {
+      "evidence_record_id": "sec-issuer-alias:0001356576:SUPN",
+      "id": "1d92454b-56d8-5dd1-800e-0e8c7405941f",
+      "issue_type": "unsupported_sec_alias_label",
+      "normalized_label": "supernus inc common stock supn st",
+      "observed_label": "Supernus, Inc. - Common Stock (SUPN) [ST]",
+      "occurrence_count": 1,
+      "record_hash": "f81185fa884178b5b1badf0d93714f8e52dd8c2556a1fed75f318459fac575b4",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20038026-row-0064"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "SUPN"
     },
     {
       "id": "1d9c1d74-1e0e-567f-a116-3857efe567de",
@@ -317150,6 +317230,25 @@
       "ticker": "TTM"
     },
     {
+      "evidence_record_id": "sec-issuer-alias:0001564708:NWS",
+      "id": "2aa1e536-f6a3-5ce7-a0b8-a59811bb9a3d",
+      "issue_type": "unsupported_sec_alias_label",
+      "normalized_label": "news corporation class b common stock nws st",
+      "observed_label": "News Corporation - Class B Common Stock (NWS) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "f8a493a74a4cbc4fa6b401cca4bd0602e90be4dae3c9b0f323b6ce52f752829c",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20034500-row-0060",
+        "house-ptr-2026-20038026-row-0052"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "NWS"
+    },
+    {
       "id": "2aa515ff-83cd-5dd9-b7a8-4b3944c02fcc",
       "issue_type": "unresolved_asset_resolution",
       "normalized_label": "WISDOMTREE US CAP DIV GROWTH ETF",
@@ -322509,23 +322608,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "CTRM"
-    },
-    {
-      "id": "3475e13d-08bc-5bd1-9baa-796a2f92aacf",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "wuxi apptec co reg shs h wuxif st",
-      "observed_label": "WUXI APPTEC CO REG SHS H (WUXIF) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "3f2763ecabf0de447f55f74323d687d9d9b396346889e3c1d0b536f77bdd7491",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035622-row-0055"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "WUXIF"
     },
     {
       "id": "3476f0b8-16f5-5c6b-bb2f-ad30b7e2203c",
@@ -330631,24 +330713,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "FPX"
-    },
-    {
-      "evidence_record_id": "sec-issuer-alias:0001670592:YETI",
-      "id": "4354219c-f3d4-575f-a807-bb64a3f44521",
-      "issue_type": "unsupported_sec_alias_label",
-      "normalized_label": "yeti holdings inc common stock yeti st",
-      "observed_label": "YETI Holdings, Inc. Common Stock (YETI) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "16359dc0a5b1a29a7e04f4e104d4df6f04ace7e75d473460df17debef4f615c8",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035622-row-0056"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "YETI"
     },
     {
       "id": "435f697d-cfd8-5b68-b4cf-106c1b7c97c0",
@@ -340651,6 +340715,24 @@
       "ticker": "EMRZX"
     },
     {
+      "id": "552cad38-855c-53cc-8072-4da9db904060",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "wuxi apptec co reg shs h wuxif st",
+      "observed_label": "WUXI APPTEC CO REG SHS H (WUXIF) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "7c16491b2877917a739187c228ab596bd1614ea82417682de24d98c6bea8e938",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035622-row-0055",
+        "house-ptr-2026-20038026-row-0079"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "WUXIF"
+    },
+    {
       "id": "552eb66d-0bea-50bf-bcee-0a9ecf056714",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "vaneck vectors retail etf",
@@ -340939,6 +341021,27 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "GD"
+    },
+    {
+      "evidence_record_id": "sec-issuer-alias:0001145197:PODD",
+      "id": "55b237a7-684d-5c2a-874a-e61542d652d6",
+      "issue_type": "unsupported_sec_alias_label",
+      "normalized_label": "insulet corporation common stock podd st",
+      "observed_label": "Insulet Corporation - Common Stock (PODD) [ST]",
+      "occurrence_count": 4,
+      "record_hash": "f0bd51b679e6d3d506036a6378b6f588e2df497fe27020605ac2bd20769e0e32",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035390-row-0029",
+        "house-ptr-2026-20035622-row-0027",
+        "house-ptr-2026-20035788-row-0030",
+        "house-ptr-2026-20038026-row-0039"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "PODD"
     },
     {
       "evidence_record_id": "sec-issuer-alias:0001751788:DOW",
@@ -342772,6 +342875,24 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "MAXR"
+    },
+    {
+      "id": "58e6da11-ef3d-5bef-8709-ef5fd7b44081",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "compass inc class a common stock comp st",
+      "observed_label": "Compass, Inc. Class A Common Stock (COMP) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "74f59ff2b07a3df1f5c821c48115c2aec4df3c226f5becefd575a4977dd3bdca",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035190-row-0014",
+        "house-ptr-2026-20038026-row-0026"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "COMP"
     },
     {
       "id": "58e93dba-7202-54b0-aa80-ea2206387299",
@@ -353619,6 +353740,24 @@
       "ticker": "NOW"
     },
     {
+      "id": "6c76512c-ef6c-5a11-a06b-1248e6c62931",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "murata manufacturing ordinary shares mraaf st",
+      "observed_label": "Murata Manufacturing Ordinary Shares (MRAAF) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "0060c7dbe040325766746ef9b507b7d99e2a299469cc96fcb825b72a6e3945cb",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035788-row-0040",
+        "house-ptr-2026-20038026-row-0049"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "MRAAF"
+    },
+    {
       "id": "6c80a90b-d275-50a2-8239-411df5ea478a",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "pacwest bancorp pacw st",
@@ -356335,6 +356474,23 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "GEHC"
+    },
+    {
+      "id": "71cdfe1e-3ae2-586f-90c5-c5e25fa7c6f0",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "chugai pharmaceutical co ltd ordinary shares chgcf st",
+      "observed_label": "Chugai Pharmaceutical Co Ltd Ordinary Shares (CHGCF) [ST]",
+      "occurrence_count": 1,
+      "record_hash": "5b6b196b46971dff864d8bb3ad7fc11c9371b1c0991964ddf21b20c6beb4c7af",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20038026-row-0021"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "CHGCF"
     },
     {
       "id": "71d1d134-8a04-5686-a7bc-da8488d99841",
@@ -363789,32 +363945,6 @@
       "ticker": "CIVI"
     },
     {
-      "id": "8085f04e-8986-537a-b941-903492939111",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "dell technologies inc class c common stock dell st",
-      "observed_label": "Dell Technologies Inc. Class C Common Stock (DELL) [ST]",
-      "occurrence_count": 16,
-      "record_hash": "40e4b441f27b77175b964350cc710baf8e41645598f4cf87a9da759fcd8a7f49",
-      "sample_transaction_ids": [
-        "house-ptr-2024-20025518-row-0003",
-        "house-ptr-2024-20025986-row-0004",
-        "house-ptr-2024-20026174-row-0003",
-        "house-ptr-2025-20026762-row-0014",
-        "house-ptr-2025-20029089-row-0005",
-        "house-ptr-2025-20030291-row-0037",
-        "house-ptr-2025-20030295-row-0023",
-        "house-ptr-2025-20030891-row-0193",
-        "house-ptr-2025-20030891-row-0194",
-        "house-ptr-2025-20033421-row-0013"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "DELL"
-    },
-    {
       "id": "8096c22e-4b36-504f-bce6-06b356a167d0",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "oppenheimer steelpath mlp income c nasdaq",
@@ -370063,23 +370193,6 @@
       "ticker": "INTC"
     },
     {
-      "id": "8c282f35-d5b4-5031-b067-2a76d54f1cff",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "murata manufacturing ordinary shares mraaf st",
-      "observed_label": "Murata Manufacturing Ordinary Shares (MRAAF) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "dbe5d726f4a3c12446d6418b96c85bc7c3bf53e243b2f82fada061fefd464b65",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035788-row-0040"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "MRAAF"
-    },
-    {
       "id": "8c2a400c-618d-59cd-b8fa-a481b38a7efc",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "bp p l c bp filing status new subholding of merrill lynch ira",
@@ -371374,6 +371487,24 @@
       ],
       "source_id": "asset_resolution",
       "source_record_id": "asset-resolution-95045e1d2f7658b9"
+    },
+    {
+      "id": "8e2792ef-ef3b-509b-903e-977d402cf37e",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "bank nova scotia halifax pfd 3 ordinary shares bns st",
+      "observed_label": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares (BNS) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "b929335ca44dd41c10e6070180c255cedad789dee0a3e3b5dd8a775a33bbd531",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035788-row-0008",
+        "house-ptr-2026-20038026-row-0011"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "BNS"
     },
     {
       "id": "8e280c5e-0cfd-5562-bad6-da2304289a13",
@@ -375109,23 +375240,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "NFX"
-    },
-    {
-      "id": "95a06b42-7029-5d35-808f-995959138105",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "leonardo spa ord finmf st",
-      "observed_label": "LEONARDO SPA ORD (FINMF) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "7728d2fd32abd8aabda0122b36d3275ab4b5b292647fcb3547ab8677448edb21",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20033983-row-0081"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "FINMF"
     },
     {
       "evidence_record_id": "sec-issuer-alias:0000034903:FRT",
@@ -383426,6 +383540,32 @@
       "ticker": "IGSB"
     },
     {
+      "id": "a4c0806b-2f1a-5506-bfa9-204adcbbcc53",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "dell technologies inc class c common stock dell st",
+      "observed_label": "Dell Technologies Inc. Class C Common Stock (DELL) [ST]",
+      "occurrence_count": 17,
+      "record_hash": "8bd25cd832e5b166d0da81ffcb549433f1e7d5131fd20cef736957d1619d3273",
+      "sample_transaction_ids": [
+        "house-ptr-2024-20025518-row-0003",
+        "house-ptr-2024-20025986-row-0004",
+        "house-ptr-2024-20026174-row-0003",
+        "house-ptr-2025-20026762-row-0014",
+        "house-ptr-2025-20029089-row-0005",
+        "house-ptr-2025-20030291-row-0037",
+        "house-ptr-2025-20030295-row-0023",
+        "house-ptr-2025-20030891-row-0193",
+        "house-ptr-2025-20030891-row-0194",
+        "house-ptr-2025-20033421-row-0013"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "DELL"
+    },
+    {
       "id": "a4c132a0-6559-5ed7-8bb7-83358638f573",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "red hat inc nyse",
@@ -383558,32 +383698,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "SBGI"
-    },
-    {
-      "id": "a53d39b2-81b9-5175-8a99-e1e0b51ec8d0",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "wells fargo company common stock wfc st",
-      "observed_label": "Wells Fargo & Company Common Stock (WFC) [ST]",
-      "occurrence_count": 20,
-      "record_hash": "867bc2e852375390a97ee1f90fa3f4aaf7fb552aa7bd211c27a13afb054c4b3b",
-      "sample_transaction_ids": [
-        "house-ptr-2024-20025719-row-0147",
-        "house-ptr-2024-20025799-row-0122",
-        "house-ptr-2025-20026756-row-0011",
-        "house-ptr-2025-20027936-row-0048",
-        "house-ptr-2025-20029038-row-0111",
-        "house-ptr-2025-20030387-row-0287",
-        "house-ptr-2025-20030551-row-0013",
-        "house-ptr-2025-20032066-row-0060",
-        "house-ptr-2025-20032070-row-0227",
-        "house-ptr-2025-20032070-row-0228"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "WFC"
     },
     {
       "evidence_record_id": "sec-issuer-alias:0001075531:BKNG",
@@ -384387,6 +384501,24 @@
       "ticker": "BMGAX"
     },
     {
+      "id": "a6c5ec59-c964-5103-9c91-a3292936265b",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "leonardo spa ord finmf st",
+      "observed_label": "LEONARDO SPA ORD (FINMF) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "1bfed6ff873f34d3fac1f02aa055e2ec1d50bdf276314f52c75933eafc365cf1",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20033983-row-0081",
+        "house-ptr-2026-20038026-row-0043"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "FINMF"
+    },
+    {
       "id": "a6d61116-6493-508d-ade7-584afe78ad72",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "ashted grp plc s adr ashgy st",
@@ -384963,6 +385095,23 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "IBM"
+    },
+    {
+      "id": "a7d0db23-6b8d-5373-ab24-7cfba6e631c1",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "bright horizon energy corporation common stock hzn st",
+      "observed_label": "Bright Horizon Energy Corporation Common Stock (HZN) [ST]",
+      "occurrence_count": 1,
+      "record_hash": "f9685025c3f2c5c45c27bff8fd58b501885da81f15724e06345281dc3a1ef86a",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20038026-row-0015"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "HZN"
     },
     {
       "id": "a7d9653a-5557-5188-b4ed-2bb691822758",
@@ -386141,24 +386290,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "AB"
-    },
-    {
-      "id": "a9f9b677-2378-5f13-a85c-80558d13475a",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "ceco environmental corp common stock ceco st",
-      "observed_label": "CECO Environmental Corp. - Common Stock (CECO) [ST]",
-      "occurrence_count": 2,
-      "record_hash": "1229c557448fed975175808ae1182113577085fc11bec2bf847065d84fef0690",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20034906-row-0018",
-        "house-ptr-2026-20035390-row-0011"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "CECO"
     },
     {
       "id": "a9f9e606-3416-5440-8547-17d5cd835558",
@@ -387345,24 +387476,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "BK"
-    },
-    {
-      "id": "ac3ff4d5-d4ed-5119-8be9-ec822776f3d8",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "moog inc class a common stock mog a st",
-      "observed_label": "Moog Inc. Class A Common Stock (MOG.A) [ST]",
-      "occurrence_count": 2,
-      "record_hash": "5a36efb1a5f39da195079836bcfeed0e4d2c89d628c77a8a6a8335789d4d09af",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035390-row-0038",
-        "house-ptr-2026-20035622-row-0034"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "MOG.A"
     },
     {
       "evidence_record_id": "sec-issuer-alias:0000046080:HAS",
@@ -388769,6 +388882,25 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "AAON"
+    },
+    {
+      "id": "aef53b38-b508-521e-a4cd-44ac0216c02f",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "moog inc class a common stock mog a st",
+      "observed_label": "Moog Inc. Class A Common Stock (MOG.A) [ST]",
+      "occurrence_count": 3,
+      "record_hash": "84b285f4755f7307a1bd0b3bf087852e36be524e035be2f1bdd1aa9dda53e351",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035390-row-0038",
+        "house-ptr-2026-20035622-row-0034",
+        "house-ptr-2026-20038026-row-0047"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "MOG.A"
     },
     {
       "id": "aefa0b66-45d5-5e81-9f28-7e6b5428cf5b",
@@ -398593,23 +398725,6 @@
       "ticker": "GEM"
     },
     {
-      "id": "c1b0be54-0a4f-5a33-a402-8a9ec1679f99",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "bank nova scotia halifax pfd 3 ordinary shares bns st",
-      "observed_label": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares (BNS) [ST]",
-      "occurrence_count": 1,
-      "record_hash": "342b4112ceb5c824c5d749fa4ede34b496c41d54e80e1de4fa7ab377eedef3cf",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035788-row-0008"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "BNS"
-    },
-    {
       "id": "c1b28cfc-4d6c-5d34-a41d-23ac163884a2",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "ishares edge msci usa momentum factor etf",
@@ -400482,24 +400597,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "AAGIY"
-    },
-    {
-      "id": "c566060f-1dab-578a-a5f0-728ac06daf7c",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "deutsche bank ag common stock db st",
-      "observed_label": "Deutsche Bank AG Common Stock (DB) [ST]",
-      "occurrence_count": 2,
-      "record_hash": "718c7b4ed24ead4e0ba2eae1532173fbc9561cb218fa539a86d7c77c27bb4628",
-      "sample_transaction_ids": [
-        "house-ptr-2025-20030146-row-0036",
-        "house-ptr-2025-20030332-row-0038"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "DB"
     },
     {
       "id": "c568a215-792c-59f8-8756-9bbe7c158429",
@@ -432254,9 +432351,9 @@
     {
       "artifact_date": "2026-12-16",
       "path": "data/context/asset_resolution.json",
-      "record_hash": "c8f08b3969a3d3b8c61c07021d9fd5e169c4cc005edad48369eb0f256d63ce82",
+      "record_hash": "0576b6a993957dadbb09bb0f8ece915b8e1f5ff4c386971ea032c4b3317e6d54",
       "schema_version": "asset-resolution-context-v1",
-      "sha256": "d2bdbc624a81b314b9ba234ac2cef1be1777e298a30a61f49ad15c4c6c77bb28",
+      "sha256": "dbad05d8d0a63011232eb859c3408f46a15bec72367f15f24a848b243832fce3",
       "source_id": "asset_resolution",
       "source_tier": "curated_parser_context"
     },
@@ -432272,9 +432369,9 @@
     {
       "artifact_date": "2026-12-16",
       "path": "logical:combined-disclosure-labels",
-      "record_hash": "af10308085379ba9f191028907f602bf348fcebe769b344d2e1fcf4899804ca9",
+      "record_hash": "616852022b7776b4d6595cc3745faf0ece9f18a9d8ab8ae5a4c455eb56a4cda5",
       "schema_version": "combined-disclosure-labels-v1",
-      "sha256": "84548972b58340287eb6c4c50dcc8cfacdc8b050d07f2c2dcb00cc5d3c25fd48",
+      "sha256": "c7951d1fe3b50980e271677c632807f7f4ecff2b65b81863842ae532a8fdc44e",
       "source_id": "disclosure_labels",
       "source_tier": "official_parser_preview"
     },
@@ -432380,27 +432477,27 @@
     {
       "artifact_date": "2026-12-16",
       "path": "data/disclosures/house_ptr/2026.json",
-      "record_hash": "cb81f0847caf83e3a295228bc61f313f1009d7f780d35b35513497030cb93ebd",
+      "record_hash": "16bd0905b0729055eb0627734bd3461d02729ff517816c7d0e7606ce8972e054",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "fd791b232bb0659d70aa5bc1f8e3dcc0a335a495da5409a3f400addd7c1644e3",
+      "sha256": "f8c9530453c5059c194bb4ab97da985c5409d7dacc24266b20e76283d2866154",
       "source_id": "house_ptr_transactions:2026",
       "source_tier": "official_parser_preview"
     },
     {
       "artifact_date": "2026-12-16",
       "path": "data/disclosures/house_ptr_transactions.json",
-      "record_hash": "044326c6feb19e2034958f26b177f6e55815b3ca53cf20e9e785214d0f33cbb8",
+      "record_hash": "bcb289a57a39abfcb0be58262b335413c4667a0795930d64d0e7c2df558f6a9d",
       "schema_version": "house-ptr-transactions-manifest-v2",
-      "sha256": "c7b2f880816e074438e826612439a219b0d95275d0a5ca52c133cf8cb5a5b6fc",
+      "sha256": "2275ff02297857039c2a07951c3603ef63581fb51f36bb5c83eee70f841ba612",
       "source_id": "house_ptr_transactions:index",
       "source_tier": "official_parser_preview"
     },
     {
       "artifact_date": "2026-12-16",
       "path": "data/context/market_prices.json",
-      "record_hash": "1ec89306241c9a6f530d7c5b50bae0b8c9cc08a20fc077e5e28ddc2aa8dec00f",
+      "record_hash": "5190aca5ee684edb1b09de16013f52587e441ef8d6566d063797acbaed5ee656",
       "schema_version": null,
-      "sha256": "02322a1f1e4d8a1050748c2dfbffd35e3321ce86d1df1e59ea0139a0ab82f7de",
+      "sha256": "5fc1841a26f996e0ebf20ec54a675bebc70b3ab3b85e3c3aedb3ea2530463d5e",
       "source_id": "market_prices",
       "source_tier": "market_data_provider"
     },
@@ -432458,17 +432555,17 @@
     "identifier_count": 1096,
     "issuer_count": 1152,
     "organization_count": 1154,
-    "quality_issue_count": 7466,
+    "quality_issue_count": 7471,
     "quality_issue_counts": {
       "unresolved_asset_resolution": 545,
-      "unresolved_disclosed_ticker": 5512,
-      "unsupported_sec_alias_label": 1409
+      "unresolved_disclosed_ticker": 5516,
+      "unsupported_sec_alias_label": 1410
     },
     "relationship_count": 0,
     "sec_evidence_supported_symbol_count": 1087,
     "sector_count": 55,
     "ticker_history_count": 1194,
-    "unlinked_disclosure_label_occurrence_count": 29384
+    "unlinked_disclosure_label_occurrence_count": 29387
   },
   "ticker_histories": [
     {

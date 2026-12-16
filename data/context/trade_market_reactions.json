@@ -3,16 +3,16 @@
   "coverage_diagnostics": {
     "complete_calendar_window_count": 4473,
     "coverage_reason_counts": {
-      "complete_requested_windows": 4522,
-      "some_requested_windows_unavailable": 6
+      "complete_requested_windows": 4532,
+      "some_requested_windows_unavailable": 9
     },
     "duplicate_reaction_ids": [],
-    "incomplete_calendar_window_count": 55,
+    "incomplete_calendar_window_count": 68,
     "missing_provider_provenance_count": 0,
-    "row_count": 4528,
+    "row_count": 4541,
     "status_counts": {
-      "covered": 4522,
-      "partial": 6
+      "covered": 4532,
+      "partial": 9
     },
     "symbol_year_partitions": {
       "AAPL:2014": {
@@ -880,10 +880,10 @@
         "year": 2025
       },
       "MSFT:2026": {
-        "bytes": 830650,
+        "bytes": 929817,
         "path": "trade_market_reactions/msft/2026.json",
-        "reaction_count": 70,
-        "sha256": "b0f01b3d60200a03031f2adbcdf61a5157a6506ae028e9375034e9494bdc40a5",
+        "reaction_count": 79,
+        "sha256": "a75b14d075d57468aa7fd188f16dd774bac2ac087571d784ad85d423ea288a56",
         "symbol": "MSFT",
         "year": 2026
       },
@@ -968,10 +968,10 @@
         "year": 2025
       },
       "NVDA:2026": {
-        "bytes": 586891,
+        "bytes": 616708,
         "path": "trade_market_reactions/nvda/2026.json",
-        "reaction_count": 50,
-        "sha256": "67a21fa173a450525a0b4fd405cf0e8ffa7dd85832e2adb82caba8460cd30e92",
+        "reaction_count": 53,
+        "sha256": "50a84e182d3efffc4208623cd42b6bfb774d55b73049c52a75ee9437d07b9531",
         "symbol": "NVDA",
         "year": 2026
       },
@@ -1248,10 +1248,10 @@
         "year": 2025
       },
       "TSLA:2026": {
-        "bytes": 106004,
+        "bytes": 115256,
         "path": "trade_market_reactions/tsla/2026.json",
-        "reaction_count": 9,
-        "sha256": "f71eaef4d3cde789147c21f9fdb8f70e1af62ce086dbea4129cc1beb9633fe7a",
+        "reaction_count": 10,
+        "sha256": "a952650d35acadd5f8c5565678667c70556a834c43408c650e02c38358704b78",
         "symbol": "TSLA",
         "year": 2026
       },
@@ -2444,10 +2444,10 @@
         "year": 2025
       },
       "MSFT:2026": {
-        "bytes": 830650,
+        "bytes": 929817,
         "path": "trade_market_reactions/msft/2026.json",
-        "reaction_count": 70,
-        "sha256": "b0f01b3d60200a03031f2adbcdf61a5157a6506ae028e9375034e9494bdc40a5",
+        "reaction_count": 79,
+        "sha256": "a75b14d075d57468aa7fd188f16dd774bac2ac087571d784ad85d423ea288a56",
         "symbol": "MSFT",
         "year": 2026
       },
@@ -2532,10 +2532,10 @@
         "year": 2025
       },
       "NVDA:2026": {
-        "bytes": 586891,
+        "bytes": 616708,
         "path": "trade_market_reactions/nvda/2026.json",
-        "reaction_count": 50,
-        "sha256": "67a21fa173a450525a0b4fd405cf0e8ffa7dd85832e2adb82caba8460cd30e92",
+        "reaction_count": 53,
+        "sha256": "50a84e182d3efffc4208623cd42b6bfb774d55b73049c52a75ee9437d07b9531",
         "symbol": "NVDA",
         "year": 2026
       },
@@ -2812,10 +2812,10 @@
         "year": 2025
       },
       "TSLA:2026": {
-        "bytes": 106004,
+        "bytes": 115256,
         "path": "trade_market_reactions/tsla/2026.json",
-        "reaction_count": 9,
-        "sha256": "f71eaef4d3cde789147c21f9fdb8f70e1af62ce086dbea4129cc1beb9633fe7a",
+        "reaction_count": 10,
+        "sha256": "a952650d35acadd5f8c5565678667c70556a834c43408c650e02c38358704b78",
         "symbol": "TSLA",
         "year": 2026
       },
@@ -3060,26 +3060,26 @@
         "year": 2020
       }
     },
-    "reaction_count": 4528
+    "reaction_count": 4541
   },
   "summary": {
     "complete_calendar_window_count": 4473,
-    "covered_row_count": 4522,
+    "covered_row_count": 4532,
     "distinct_asset_symbol_count": 21,
     "distinct_benchmark_symbol_count": 10,
     "duplicate_reaction_id_count": 0,
-    "market_context_row_count": 4528,
+    "market_context_row_count": 4541,
     "missing_provider_provenance_count": 0,
-    "partial_row_count": 6,
-    "review_required_context_row_count": 4528,
+    "partial_row_count": 9,
+    "review_required_context_row_count": 4541,
     "skip_counts_by_reason": {
       "missing_asset_series": 810,
-      "missing_market_reference": 41508,
-      "missing_or_invalid_disclosed_ticker": 28417,
+      "missing_market_reference": 41584,
+      "missing_or_invalid_disclosed_ticker": 28420,
       "ticker_history_outside_effective_range": 4,
       "unresolved_target_asset": 1423
     },
-    "skipped_transaction_count": 72162,
-    "source_transaction_count": 76690
+    "skipped_transaction_count": 72241,
+    "source_transaction_count": 76782
   }
 }
