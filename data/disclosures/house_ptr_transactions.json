@@ -1,6 +1,6 @@
 {
   "context_label": "Official House Clerk PTR parser previews. Every row remains review-gated and is not a reviewed public-production trade. Image-only filings are reported as OCR required.",
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "latest_batch_failures": [],
   "schema_version": "house-ptr-transactions-manifest-v2",
   "source": {
@@ -11,15 +11,15 @@
   },
   "summary": {
     "action_counts": {
-      "BUY": 27749,
+      "BUY": 27755,
       "EXCHANGE": 552,
-      "SELL": 26985
+      "SELL": 26991
     },
     "asset_class_counts": {
       "crypto": 95,
-      "equity": 40548,
+      "equity": 40556,
       "etf": 1269,
-      "fixed_income": 6105,
+      "fixed_income": 6109,
       "mutual_fund": 124,
       "option": 762,
       "unknown": 6383
@@ -36,21 +36,21 @@
       "2023": 457,
       "2024": 449,
       "2025": 497,
-      "2026": 493
+      "2026": 496
     },
     "document_status_counts": {
       "ocr_required": 2017,
-      "parser_preview": 5698
+      "parser_preview": 5701
     },
     "duplicate_candidate_group_count": 1178,
     "duplicate_candidate_transaction_count": 2508,
     "latest_batch_error_count": 0,
-    "latest_batch_selected_document_count": 1,
+    "latest_batch_selected_document_count": 3,
     "official_count": 302,
-    "parser_preview_transaction_count": 55286,
-    "processed_document_count": 7715,
+    "parser_preview_transaction_count": 55298,
+    "processed_document_count": 7718,
     "public_production_trade_count": 0,
-    "review_required_transaction_count": 55286,
+    "review_required_transaction_count": 55298,
     "withheld_unrecognized_amount_row_count": 195
   },
   "year_partitions": {
@@ -61,7 +61,7 @@
       "path": "data/disclosures/house_ptr/2015.json",
       "processed_document_count": 720,
       "public_production_trade_count": 0,
-      "sha256": "929710eb3fddda7af855a6d56a5a0818846c36bb9f2b71ae00fd3ad000fb8154"
+      "sha256": "dcbed3728dc2284cfd69a44a678f3538ab5cc3b8a0360e2277a595354b692869"
     },
     "2016": {
       "bytes": 6080108,
@@ -70,7 +70,7 @@
       "path": "data/disclosures/house_ptr/2016.json",
       "processed_document_count": 765,
       "public_production_trade_count": 0,
-      "sha256": "9f37ddb827b871fe91ca0e93ef23d08d4b66402e98c45866b3bb0dccea874125"
+      "sha256": "dd20c31e9871365f030f4a924327ba921db341af71d54658a1c1ec2182370266"
     },
     "2017": {
       "bytes": 6018841,
@@ -79,7 +79,7 @@
       "path": "data/disclosures/house_ptr/2017.json",
       "processed_document_count": 800,
       "public_production_trade_count": 0,
-      "sha256": "1e0a159be7957329bc35880e50c0d57409511a1de395a7de1fe85fcc509b0b32"
+      "sha256": "addfa8d79394aaaadb1c7e6b5a0b86495d15cca670bec62a06fcf40bd4135af5"
     },
     "2018": {
       "bytes": 6574108,
@@ -88,7 +88,7 @@
       "path": "data/disclosures/house_ptr/2018.json",
       "processed_document_count": 830,
       "public_production_trade_count": 0,
-      "sha256": "8bbb5981d2bc29911ca1ccc158550d6e2ed5a5cc9e46cc75b97eac83f72dd20e"
+      "sha256": "fa7cab0016b4a86546efefff726de7539b12fd7e85597bc6b62996ed34cd1eb3"
     },
     "2019": {
       "bytes": 7496624,
@@ -97,7 +97,7 @@
       "path": "data/disclosures/house_ptr/2019.json",
       "processed_document_count": 681,
       "public_production_trade_count": 0,
-      "sha256": "e9baae11882346fca8ddd1b6eb0c5597b9e254ad27a5c0a233c4d3ae21f34ca1"
+      "sha256": "09c04365eea61d3166438932fc9ad244d186cd23a45b9bd570cab36adc673452"
     },
     "2020": {
       "bytes": 9793319,
@@ -106,7 +106,7 @@
       "path": "data/disclosures/house_ptr/2020.json",
       "processed_document_count": 732,
       "public_production_trade_count": 0,
-      "sha256": "e6802c3cb080b7e79a03ddf41abea3771a025b60348ddf644cf7987eaae3ff6b"
+      "sha256": "05b909208591aaa13c8e6cbdb932e1d8d71aae62d4f3e7025f55609bcaa6ac7f"
     },
     "2021": {
       "bytes": 7312091,
@@ -115,7 +115,7 @@
       "path": "data/disclosures/house_ptr/2021.json",
       "processed_document_count": 668,
       "public_production_trade_count": 0,
-      "sha256": "b097ff502b4de38d6d02fc9d62e753f56e7a67a5f215b0ea246b0a75edf44ca9"
+      "sha256": "9d237b0cfd180fe00304c90783a298bfc7a1d19cb74452298cf57c074677d784"
     },
     "2022": {
       "bytes": 5202670,
@@ -124,7 +124,7 @@
       "path": "data/disclosures/house_ptr/2022.json",
       "processed_document_count": 623,
       "public_production_trade_count": 0,
-      "sha256": "78be98db4883e1b88b8f41b4b84337b0e6cc8642cfe190c1f1157c31a4ad4404"
+      "sha256": "2211c85c9241f6970794bc102d473cf001ac27e2595340c9e267a6dfc1bd6c4c"
     },
     "2023": {
       "bytes": 5621080,
@@ -133,7 +133,7 @@
       "path": "data/disclosures/house_ptr/2023.json",
       "processed_document_count": 457,
       "public_production_trade_count": 0,
-      "sha256": "260c8ea5a7799c79181e8e3d076506b5dcf9c712e5ae3569020d2a257953bbc7"
+      "sha256": "169bfffb958b7ec592d2710364ea147c5028bd760f69ea420ef91a25e0fd4640"
     },
     "2024": {
       "bytes": 3890270,
@@ -142,7 +142,7 @@
       "path": "data/disclosures/house_ptr/2024.json",
       "processed_document_count": 449,
       "public_production_trade_count": 0,
-      "sha256": "ed527cb778bceb83fd2161efbc47b763a6421b264248f84c55cfde7162bd8eea"
+      "sha256": "1ec617d39bb61b158bf3ae31b9a92f4a31aa1a38dfa5dcedb5c5552cdb12089c"
     },
     "2025": {
       "bytes": 9627883,
@@ -151,16 +151,16 @@
       "path": "data/disclosures/house_ptr/2025.json",
       "processed_document_count": 497,
       "public_production_trade_count": 0,
-      "sha256": "a6f5df3fefb98222653d25c6549e644a5505884c83fc1bb0e1537670950e8726"
+      "sha256": "e6c4e616ae822136c876b9089279d660ca44c7ceb6054edc37e2b00465fb14b0"
     },
     "2026": {
-      "bytes": 5835534,
+      "bytes": 5857715,
       "official_count": 102,
-      "parser_preview_transaction_count": 4081,
+      "parser_preview_transaction_count": 4093,
       "path": "data/disclosures/house_ptr/2026.json",
-      "processed_document_count": 493,
+      "processed_document_count": 496,
       "public_production_trade_count": 0,
-      "sha256": "52cf1a2c5ce124bcda5fba9ae660f7873c349ccc81c107d69db490c655b9ed1e"
+      "sha256": "fd791b232bb0659d70aa5bc1f8e3dcc0a335a495da5409a3f400addd7c1644e3"
     }
   }
 }

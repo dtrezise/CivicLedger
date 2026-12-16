@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149577782,
+        "current": 149643051,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -41,7 +41,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 3157725,
+      "bytes": 3157799,
       "group": "timelines",
       "key": "congress:G000583",
       "path": "data/partitions/timelines/congress-g000583.json",
@@ -73,7 +73,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2135689,
+      "bytes": 2135623,
       "group": "timelines",
       "key": "congress:W000802",
       "path": "data/partitions/timelines/congress-w000802.json",
@@ -87,20 +87,20 @@
       "bytes": 4537243,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149577782
+    "total_bytes": 149643051
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6023194
+      "total_bytes": 6039773
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30288737
+      "total_bytes": 30295839
     },
     "roles": {
       "candidate_bytes": 2668761,
@@ -109,10 +109,10 @@
       "total_bytes": 3376187
     },
     "timelines": {
-      "candidate_bytes": 18603382,
+      "candidate_bytes": 18603390,
       "candidate_count": 6,
       "partition_count": 366,
-      "total_bytes": 101326381
+      "total_bytes": 101365511
     }
   },
   "large_bootstrap_artifacts_kept_static": [
@@ -136,9 +136,9 @@
   },
   "projected_static_footprint_if_candidates_moved": {
     "asset_count": 432,
-    "bytes_removed": 21272143,
+    "bytes_removed": 21272151,
     "candidate_count": 7,
-    "remaining_total_bytes": 128305639
+    "remaining_total_bytes": 128370900
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 415,
-    "manifest_sha256": "fc5fe67f987262e16eb88791ba8bd39aac5e709536044496d38c9e80f6d1932f"
+    "manifest_sha256": "01879526b74c6adc0f7aee3586678012ce3742b2c2c759ff3d70fdc1115bb849"
   }
 }
