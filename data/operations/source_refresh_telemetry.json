@@ -19,7 +19,7 @@
       "count_metric": "processed_document_count",
       "current_record_count": 7721,
       "current_schema_version": "house-ptr-transactions-manifest-v2",
-      "current_summary_sha256": "d8da321448d19556b19cd908b087c0a42ca280b957f6193cf89f5b201c6ce90e",
+      "current_summary_sha256": "5a56f4c70d45c55b266017d44c7e1ebf64cc83390b004ea7596e2e1a49454622",
       "path": "data/disclosures/house_ptr_transactions.json",
       "source_id": "house-ptr-transactions",
       "status": "changed"
@@ -31,7 +31,7 @@
       "count_metric": "indexed_document_count",
       "current_record_count": 0,
       "current_schema_version": "judicial-disclosure-manifest-v1",
-      "current_summary_sha256": "a41e5f4b4d1aed2adcb459e88071ab3d740a8a6f709110b6ad4101bdc00aa781",
+      "current_summary_sha256": "ef232f8e4fe147e0ad5836d9983d39eddf622ec8a3938f9e54a7debc2bd19858",
       "path": "data/disclosures/judicial_disclosure_manifest.json",
       "source_id": "judicial-disclosure-manifest",
       "status": "changed"
@@ -73,7 +73,7 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
@@ -1357,6 +1357,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-12-16T19:58:47Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-12-17T16:55:27Z",
+        "duration_seconds": 619.0,
+        "failure_count": 0,
+        "run_id": "50104465414-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-12-17T16:45:08Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1584,8 +1593,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 142,
-    "refresh_run_count": 142,
+    "measured_refresh_count": 143,
+    "refresh_run_count": 143,
     "source_failure_count": 36
   }
 }

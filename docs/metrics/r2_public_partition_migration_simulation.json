@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149731840,
+        "current": 149735331,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -87,37 +87,37 @@
       "bytes": 4537243,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149731840
+    "total_bytes": 149735331
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6040501
+      "total_bytes": 6038714
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30296084
+      "total_bytes": 30301439
     },
     "roles": {
       "candidate_bytes": 2668753,
       "candidate_count": 1,
       "partition_count": 3,
-      "total_bytes": 3376899
+      "total_bytes": 3377650
     },
     "timelines": {
       "candidate_bytes": 18631122,
       "candidate_count": 6,
       "partition_count": 366,
-      "total_bytes": 101451010
+      "total_bytes": 101449436
     }
   },
   "large_bootstrap_artifacts_kept_static": [
     {
-      "bytes": 2418066,
+      "bytes": 2419282,
       "path": "data/partitions/officials-index.json",
       "rationale": "Bootstrap artifact remains static; compact it before considering an R2 dependency for initial load."
     }
@@ -138,7 +138,7 @@
     "asset_count": 432,
     "bytes_removed": 21299875,
     "candidate_count": 7,
-    "remaining_total_bytes": 128431965
+    "remaining_total_bytes": 128435456
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 415,
-    "manifest_sha256": "2adbcebdbc1b9ec9136d18ddd8c221ba887701a0a9dcc6fbe763883df3600c67"
+    "manifest_sha256": "f74e3463659614b18f175924e7b4fe7f8ab38f6d307042b74b6e9519d176b07f"
   }
 }
