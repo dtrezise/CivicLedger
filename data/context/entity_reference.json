@@ -27442,8 +27442,8 @@
     }
   ],
   "context_label": "Canonical entity reference compiled from source-backed CivicLedger context. Unresolved or ambiguous labels are retained for review; no identifier, ownership relationship, or effective date is inferred.",
-  "dataset_hash": "98e53f30d7c72acd41f5de3938085cd9cec18ad052388cdb8ce6f81b019cd2dc",
-  "generated_at": "2026-12-17",
+  "dataset_hash": "0e943504cdf9694e629ccc970b0acc47a20dba54119666f4938f143994281e7b",
+  "generated_at": "2026-12-18",
   "methodology": {
     "identity_resolution": "Deterministic exact matching on SEC CIK, source entity ID, unique supported ticker, or exact normalized issuer name. Fuzzy matching is disabled.",
     "quality_policy": "Unsupported and multiply matched labels remain review issues and do not create links.",
@@ -251596,7 +251596,7 @@
           "confidence": 1.0,
           "id": "e773fbc2-b4e7-5907-8df7-ffa431f946c6",
           "normalized_alias": "alphabet inc class a common stock googl st",
-          "occurrence_count": 76,
+          "occurrence_count": 78,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -251604,7 +251604,7 @@
               "source_record_id": "house-ptr-2024-20024468-row-0001"
             }
           ],
-          "record_hash": "bfdc3a612f707b691e67de2192ef7d7b0778f01fa4c21d8ced073a050ca10b87",
+          "record_hash": "b14f4f93b0e158b5b3dd74d31743be72e11caaf9f1a51b50bb433b4cffeb59f6",
           "sample_transaction_ids": [
             "house-ptr-2024-20024468-row-0001",
             "house-ptr-2024-20024468-row-0002",
@@ -251712,7 +251712,7 @@
       },
       "normalized_name": "alphabet inc",
       "organization_type": "company",
-      "record_hash": "da0652ffe9f0441fcec75df276728825166d6144310323bb34b6d77c8eb30ee6",
+      "record_hash": "1de0d63f2e3989af144ad2df90501ba2c114d3e66770e8eeaf07b21b656e1a6e",
       "sector_assignments": [
         {
           "confidence": 0.8,
@@ -372315,6 +372315,23 @@
       "ticker": "TJX"
     },
     {
+      "id": "8fb503f2-28f2-5769-8a4f-10b2801925c0",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "svb t corp svbt st",
+      "observed_label": "SVB&T CORP (SVBT) [ST]",
+      "occurrence_count": 1,
+      "record_hash": "9d0a8ad9fe8d3cf056b3b9c9e83d841c87e0ab5e56e1a2caf23aa4f94fd10fbf",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20037968-row-0001"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "SVBT"
+    },
+    {
       "id": "8fbc9e1e-a41c-53e1-96bd-5f9af604544c",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "vmware inc common stock class a vmw filing status new subholding of sp m81 merrill lynch etails jones owner sp account not self directed reported",
@@ -432349,173 +432366,173 @@
   ],
   "source_snapshots": [
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/context/asset_resolution.json",
-      "record_hash": "acbda20bfcc4292266b32a1dec1b2848d3013d64c42e224253f58206429cfb2d",
+      "record_hash": "6da7b604f60423c295afbedd4c43c1a28b4bddffc4a5deebf9250578767731dc",
       "schema_version": "asset-resolution-context-v1",
-      "sha256": "5823a5303f6c518cbf74d496c87f319557381eee8ca5803eafc0b15a4c82dc54",
+      "sha256": "f92edb826e85419602552be896a0394f89a99bb8536d6dc3b3a6967561cfcc83",
       "source_id": "asset_resolution",
       "source_tier": "curated_parser_context"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/context/company_entity_reference.json",
-      "record_hash": "039e828fe812f741335742f65b641e948c40bf0f7aa5a49b544a0491a6de4fa9",
+      "record_hash": "943e42ebbf7065d310d6ca00af7c5ec2cc05fead9d4bb2b3ea47c7672eaed1ee",
       "schema_version": "company-entity-reference-v1",
       "sha256": "dac8161d784b5a41ab527a8d60f54dbc0997ffdca0e3cd2d7672d139e354095d",
       "source_id": "company_entity_reference",
       "source_tier": "curated_context"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "logical:combined-disclosure-labels",
-      "record_hash": "904c52a8daab7d9f60e9c4dc0e7956f325ff6d262a8b781e9256699c3be0fa6f",
+      "record_hash": "fa394c3f43cde8fb8f46f5249c7499874c75fb52662220cacefb161c86af8d2f",
       "schema_version": "combined-disclosure-labels-v1",
-      "sha256": "c7951d1fe3b50980e271677c632807f7f4ecff2b65b81863842ae532a8fdc44e",
+      "sha256": "9237d508c6e665768118eb20e86f2013b663cf4c18fa991e9f9e9c0d069e8837",
       "source_id": "disclosure_labels",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2015.json",
-      "record_hash": "54e8f49c8a3ba9a850c6c394c9354b328ce7d450bb166321e16c5a23763129ff",
+      "record_hash": "83bae3c099582360f41faa1ca307197ba41c20bf74fa01c56fa8b06ec996bf81",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "c9df49d3c407dae411582340841686c558eda6f1d1cb2846d0d2c2b2dd97cd54",
+      "sha256": "81ea0b45afd258f50a9bc9c0f882fcacbb61ee74eed9eef16ede5374e61d4320",
       "source_id": "house_ptr_transactions:2015",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2016.json",
-      "record_hash": "5d8bec5b0bf7f519ecdb3f19caf9c9b944855fab00f64a0323a63864463bc0bb",
+      "record_hash": "3eb97c533a893eab00898cfc21eb82c0d573447458dc3acc6b21411cf156bc5f",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "687fc39769290c6d462047f1974218ba3d53ae97619506d4548cba080287b34c",
+      "sha256": "293e5d9d03be9b24902fc8afc17b379bdb156e628a408dba6b8a4b96f16ceed5",
       "source_id": "house_ptr_transactions:2016",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2017.json",
-      "record_hash": "067bb54fdeb5e538cc24bc100ca3a13c153c5a2bc5c4fb47057de29a2287caec",
+      "record_hash": "05721ca7393e536ef4349b9d67d0c49cbf8b65b356f782dd3db83e7363721825",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "16d61bb07d56ed7e9b76a306123ef9708e350de0e6f4f9bca000c2dcfc19b3c8",
+      "sha256": "9e3d4cf717bcfc5ce0b83b54afe4ed119b7bf78df3abde63710fc992edb6af6e",
       "source_id": "house_ptr_transactions:2017",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2018.json",
-      "record_hash": "32bd65138ad35fea6cb4c67178da3df64214ae88db272c61ed77cc36a3ebbaff",
+      "record_hash": "edf8f1d7b59c938e47281fa3e61b7548a0e92d90828f3b15eb26c2aeb89ab393",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "e33dc2e5af348b039479f9c39abbf8cd3a90499b388266d49e97157cc15fed3f",
+      "sha256": "73c84628c84ce6a0419054d89550c7cbaa5aecbb5dbe08deb64b788c26b17917",
       "source_id": "house_ptr_transactions:2018",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2019.json",
-      "record_hash": "55183d185161af4751aa4aa8a2714a001a0c6a437978b2dcbfa3b1022f8306df",
+      "record_hash": "8ed030f0543a280a285bdfe325d5a076b6ea0ee5552839e032011b70a26c4988",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "a9f0bb88cd4b2b3a0c55255afe4439dd6da68183cad418efc6e200aa0418a6f0",
+      "sha256": "12e1d638a42d2a5c692a75126bc8ceecd390a4a6c7a33540264d9b92961cbaf3",
       "source_id": "house_ptr_transactions:2019",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2020.json",
-      "record_hash": "9395f98ac9d1713d4385b773ef4fdec343a664b6d88aad7bf3b2d5593d9042af",
+      "record_hash": "3ae607627e569f71ff605a1986689c64d9353799530d571a6049ad9fd2b35838",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "11c177c90964ab5609ea9fd7731914786bca67e9446d6534829269f9485b89b3",
+      "sha256": "d110ffe05c6967f19a940e7ed8b832af6762a521bbf4c86f2e6f389a71bf3901",
       "source_id": "house_ptr_transactions:2020",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2021.json",
-      "record_hash": "291b97b2312e4f1ece5c881e69afd7b5e31d9dd756ba0450e3f419272108854c",
+      "record_hash": "eecd83bd12ce46dd8082bfffcdabf57b2d7fa03d3eb4df6f1a286551b6fe35f7",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "f3f26db51ca845aeaee9420af14a0f5324ac2329e15f0713464f3f87996a3492",
+      "sha256": "f97604d443bf502352f0e4c2ba1872832171f46d839de0d2f8726bafcb02bad1",
       "source_id": "house_ptr_transactions:2021",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2022.json",
-      "record_hash": "8177c5a87db06b6bfdd7669b5eb105bb1c34f8417d6dc6cc0588da0a03c897e2",
+      "record_hash": "53e80caf7e0d3afc861351e4be40073238798ebab7f8bc366d52b2baf6ed50c3",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "b05dd93e08eae2345edf57506087df6d2fa6c42978ff7803cbdb55d7eaf9d0e6",
+      "sha256": "749e349c00f41248d01d629b8b11492ca32450c756ad6c462ade1dab2a29f6e9",
       "source_id": "house_ptr_transactions:2022",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2023.json",
-      "record_hash": "64f9844b0d6075e7dcd393dc83a1068bb1d325d9ac889993f9fb5269efb78010",
+      "record_hash": "5e472a6862761d688a7313049d3f0e50f3b851ed94f3504fc57b1ed3ab07785c",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "009d742243522357b440bf32ad94a371afed84620894b2ca5148d5312508a00b",
+      "sha256": "84a4631798dc7e0bd972582894a6c44f986a8912140eefa3f182248cfe2e8e02",
       "source_id": "house_ptr_transactions:2023",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2024.json",
-      "record_hash": "89c7186bd2ddcbf36105f4879f791869cbc1d8d1706985a673dfe73ce4b43937",
+      "record_hash": "d531b958aaff34f7fbc273f732077f2c09556cf0a86cf9c1323596cf0dc6c850",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "d0b3d2ae5de89720bf4e3e8f2944aa3c54b0a6fddb5550005a976273709a677b",
+      "sha256": "3beffab37dc12cfb6fff4b0322a8f87b3ca8d1b67b5bc2d12ab62a1c0ca26910",
       "source_id": "house_ptr_transactions:2024",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2025.json",
-      "record_hash": "204d315d81981fe617829ea2e6be4857c742603e1330542717c216663a5870ef",
+      "record_hash": "5294f04520ee6b250fcc1a8085e0b256bab73eac67daffd8f27ed1cd10bfee46",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "315eae72a19e54128cc2ccea53cb50f720df5d51446340c85bbd5969ddbe7dd6",
+      "sha256": "9ec2fb96ab508e44a2f6f6a97889d8f8a54e916028f0e78a452a3d01bb75f6ea",
       "source_id": "house_ptr_transactions:2025",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr/2026.json",
-      "record_hash": "335b297d4a210c15e9899ee12f0587d5dc543aeaeecfacb0e82eb8289f8b375b",
+      "record_hash": "23adb2398f564eea28b5b83aeb8647cdf2572d5c1373cba099e581992d511e70",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "695cfb32de25d0bc447cd359e22f90404b582d1b8cb544a91178e17727c124e5",
+      "sha256": "e346397d9ec13b9fb0763998abff3d9ae7b2c964d1d3f936ca4f65e715e01bfd",
       "source_id": "house_ptr_transactions:2026",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/house_ptr_transactions.json",
-      "record_hash": "c6fa2174be4b55a8012fc2919a4ba751bd98a43715cd191fa9d7c6677975f21e",
+      "record_hash": "91fe0633331a3ed515a6b47b856f3726c20d2fed642bfaf74b854a66388411dd",
       "schema_version": "house-ptr-transactions-manifest-v2",
-      "sha256": "406439fdca5c5449c96c79d0da4228dbe4f5fc27d26124fb018dedee42e9c2a2",
+      "sha256": "68b1a9429ca8199360f2de5e925bff455c314e0eecbd7355abf99459be89def0",
       "source_id": "house_ptr_transactions:index",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/context/market_prices.json",
-      "record_hash": "15690ba883e59886875600bfc0eee21fc3062ff1a5cd159b20d76596ecc2f44c",
+      "record_hash": "fea21523add8ae5358188c42e38c873fe92cecfa84b4fc9cf872ad15e420c12f",
       "schema_version": null,
-      "sha256": "3788eb7e9db3e072f23025f4e67e4a953279642e113a77fd8092b3abd16c2d1a",
+      "sha256": "574c71484f07c09ed555cf35dfadc257f2745b58812bde3dbbe5224e4bc36bae",
       "source_id": "market_prices",
       "source_tier": "market_data_provider"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "backend/app/services/market_prices.py#TICKER_HISTORY",
-      "record_hash": "ac0412cbb8bcaa4627357df6e6b9e99c146b1d16587a746be69c6458b62615f3",
+      "record_hash": "0e833dc5d25ba13730607f011487c7ab48f90b065649b3cabf510f60c2b3f7bd",
       "schema_version": "ticker-history-v1",
       "sha256": "2f9b2b07f8a786ac7d4a5627323ee6af92911676d7bcd35888c1fb6c17b7cf08",
       "source_id": "market_ticker_history",
       "source_tier": "source_checked_curated_reference"
     },
     {
-      "artifact_date": "2026-12-17",
+      "artifact_date": "2026-12-18",
       "path": "data/disclosures/presidential_oge_transactions.json",
-      "record_hash": "5670bafc75fee8b35996d60beb5ba68baeae05b36b0a145f367cce483c5ac054",
+      "record_hash": "1e13e135f9eed4ffd5246a37a34d472f8ee79d312a95e4fbc2b33f4dafd4be4d",
       "schema_version": "presidential-oge-transactions-v1",
-      "sha256": "93c5b65b6272aa8560fe44827221887047354bdcbdc5aeec83c67b5aa9438148",
+      "sha256": "494e87ce6a233ac1256bc4e7daa1b1b9173b1fbbd5ba16d7284ed0c560d0fd5b",
       "source_id": "presidential_oge_transactions",
       "source_tier": "official_parser_preview"
     },
@@ -432555,17 +432572,17 @@
     "identifier_count": 1096,
     "issuer_count": 1152,
     "organization_count": 1154,
-    "quality_issue_count": 7471,
+    "quality_issue_count": 7472,
     "quality_issue_counts": {
       "unresolved_asset_resolution": 545,
-      "unresolved_disclosed_ticker": 5516,
+      "unresolved_disclosed_ticker": 5517,
       "unsupported_sec_alias_label": 1410
     },
     "relationship_count": 0,
     "sec_evidence_supported_symbol_count": 1087,
     "sector_count": 55,
     "ticker_history_count": 1194,
-    "unlinked_disclosure_label_occurrence_count": 29387
+    "unlinked_disclosure_label_occurrence_count": 29393
   },
   "ticker_histories": [
     {

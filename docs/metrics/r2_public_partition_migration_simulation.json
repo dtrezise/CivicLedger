@@ -2,7 +2,7 @@
   "activation_assessment": {
     "gates": {
       "asset_count": {
-        "current": 439,
+        "current": 440,
         "rationale": "Provides an early review point below the Workers Static Assets asset-count hard limit.",
         "threshold": 15000,
         "triggered_now": false
@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149735331,
+        "current": 149808567,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -33,7 +33,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 3185531,
+      "bytes": 3186724,
       "group": "timelines",
       "key": "congress:G000583",
       "path": "data/partitions/timelines/congress-g000583.json",
@@ -73,7 +73,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2135623,
+      "bytes": 2135873,
       "group": "timelines",
       "key": "congress:W000802",
       "path": "data/partitions/timelines/congress-w000802.json",
@@ -82,42 +82,42 @@
     }
   ],
   "current_static_footprint": {
-    "asset_count": 439,
+    "asset_count": 440,
     "largest_asset": {
       "bytes": 4537243,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149735331
+    "total_bytes": 149808567
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6038714
+      "total_bytes": 6047930
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30301439
+      "total_bytes": 30307190
     },
     "roles": {
       "candidate_bytes": 2668753,
       "candidate_count": 1,
       "partition_count": 3,
-      "total_bytes": 3377650
+      "total_bytes": 3384575
     },
     "timelines": {
-      "candidate_bytes": 18631122,
+      "candidate_bytes": 18632565,
       "candidate_count": 6,
-      "partition_count": 366,
-      "total_bytes": 101449436
+      "partition_count": 367,
+      "total_bytes": 101487159
     }
   },
   "large_bootstrap_artifacts_kept_static": [
     {
-      "bytes": 2419282,
+      "bytes": 2430456,
       "path": "data/partitions/officials-index.json",
       "rationale": "Bootstrap artifact remains static; compact it before considering an R2 dependency for initial load."
     }
@@ -135,10 +135,10 @@
     }
   },
   "projected_static_footprint_if_candidates_moved": {
-    "asset_count": 432,
-    "bytes_removed": 21299875,
+    "asset_count": 433,
+    "bytes_removed": 21301318,
     "candidate_count": 7,
-    "remaining_total_bytes": 128435456
+    "remaining_total_bytes": 128507249
   },
   "safety": {
     "activates_r2": false,
@@ -150,7 +150,7 @@
   "schema_version": "civicledger-r2-migration-simulation-v1",
   "source": {
     "dataset_version": "seed-v1",
-    "evaluated_query_partition_count": 415,
-    "manifest_sha256": "f74e3463659614b18f175924e7b4fe7f8ab38f6d307042b74b6e9519d176b07f"
+    "evaluated_query_partition_count": 416,
+    "manifest_sha256": "366762c49338b14b8f2cbbd737c6fd817cea7df47b5a1bd4042758a2d381038e"
   }
 }
