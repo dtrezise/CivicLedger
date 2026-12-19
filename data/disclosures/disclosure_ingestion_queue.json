@@ -57277,6 +57277,35 @@
       "absence_inference_allowed": false,
       "agency": "United States Congress",
       "branch": "Legislative",
+      "chamber": "Senate",
+      "congress_number": 118,
+      "court": null,
+      "district": null,
+      "expected_forms": [
+        "Annual Financial Disclosure",
+        "Periodic Transaction Report"
+      ],
+      "full_name": "Sherrod Brown",
+      "indexed_document_count": 0,
+      "office": "U.S. Senator",
+      "official_id": "congress:B000944",
+      "presidential_term": "biden-46",
+      "priority": "historical_backfill",
+      "promotion_status": "raw_document_required",
+      "queue_id": "senate-public-financial-disclosure:congress:B000944:biden-46:Senate:118:senator",
+      "retrieval_mode": "official_senate_acknowledged_search",
+      "review_required": true,
+      "role_category": "senator",
+      "role_title": "U.S. Senator",
+      "source_id": "senate-public-financial-disclosure",
+      "source_status": "source_search_required",
+      "source_url": "https://api.congress.gov/v3/member/B000944?format=json",
+      "state": "OH"
+    },
+    {
+      "absence_inference_allowed": false,
+      "agency": "United States Congress",
+      "branch": "Legislative",
       "chamber": "House",
       "congress_number": 118,
       "court": null,
@@ -171882,13 +171911,13 @@
       "state": "CA"
     }
   ],
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "schema_version": "disclosure-ingestion-queue-v2",
   "summary": {
     "counts_by_branch": {
       "Executive": 74,
       "Judicial": 863,
-      "Legislative": 4991
+      "Legislative": 4992
     },
     "counts_by_congress": {
       "111": 560,
@@ -171898,29 +171927,29 @@
       "115": 561,
       "116": 550,
       "117": 557,
-      "118": 553,
+      "118": 554,
       "119": 557
     },
     "counts_by_priority": {
       "high_current_official": 1381,
-      "historical_backfill": 4544,
+      "historical_backfill": 4545,
       "presidential_baseline": 3
     },
     "counts_by_source": {
       "house-financial-disclosure": 4062,
       "judicial-financial-disclosure": 863,
       "oge-individual-disclosures": 74,
-      "senate-public-financial-disclosure": 929
+      "senate-public-financial-disclosure": 930
     },
     "counts_by_term": {
-      "biden-46": 1368,
+      "biden-46": 1369,
       "obama-44": 2559,
       "trump-45": 1364,
       "trump-47": 637
     },
     "current_or_current_term_queue_item_count": 1381,
     "indexed_document_reference_count": 30,
-    "queue_item_count": 5928,
+    "queue_item_count": 5929,
     "unique_official_count": 2192
   }
 }

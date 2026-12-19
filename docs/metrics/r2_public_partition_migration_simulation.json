@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149808567,
+        "current": 149808873,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -33,7 +33,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 3186724,
+      "bytes": 3185531,
       "group": "timelines",
       "key": "congress:G000583",
       "path": "data/partitions/timelines/congress-g000583.json",
@@ -41,7 +41,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 3167046,
+      "bytes": 3167048,
       "group": "timelines",
       "key": "congress:P000612",
       "path": "data/partitions/timelines/congress-p000612.json",
@@ -65,7 +65,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2668753,
+      "bytes": 2669264,
       "group": "roles",
       "key": "Legislative",
       "path": "data/partitions/roles/legislative.json",
@@ -73,7 +73,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2135873,
+      "bytes": 2135623,
       "group": "timelines",
       "key": "congress:W000802",
       "path": "data/partitions/timelines/congress-w000802.json",
@@ -87,37 +87,37 @@
       "bytes": 4537243,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149808567
+    "total_bytes": 149808873
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6047930
+      "total_bytes": 6038774
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30307190
+      "total_bytes": 30315126
     },
     "roles": {
-      "candidate_bytes": 2668753,
+      "candidate_bytes": 2669264,
       "candidate_count": 1,
       "partition_count": 3,
-      "total_bytes": 3384575
+      "total_bytes": 3385086
     },
     "timelines": {
-      "candidate_bytes": 18632565,
+      "candidate_bytes": 18631124,
       "candidate_count": 6,
       "partition_count": 367,
-      "total_bytes": 101487159
+      "total_bytes": 101489938
     }
   },
   "large_bootstrap_artifacts_kept_static": [
     {
-      "bytes": 2430456,
+      "bytes": 2430269,
       "path": "data/partitions/officials-index.json",
       "rationale": "Bootstrap artifact remains static; compact it before considering an R2 dependency for initial load."
     }
@@ -136,9 +136,9 @@
   },
   "projected_static_footprint_if_candidates_moved": {
     "asset_count": 433,
-    "bytes_removed": 21301318,
+    "bytes_removed": 21300388,
     "candidate_count": 7,
-    "remaining_total_bytes": 128507249
+    "remaining_total_bytes": 128508485
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 416,
-    "manifest_sha256": "366762c49338b14b8f2cbbd737c6fd817cea7df47b5a1bd4042758a2d381038e"
+    "manifest_sha256": "391c75f2664322b9027f18cdf7f0fafd4f4a1858d87403213da04b5fd9cf5e82"
   }
 }
