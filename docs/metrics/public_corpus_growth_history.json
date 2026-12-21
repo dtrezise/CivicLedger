@@ -1064,6 +1064,62 @@
         },
         "total_bytes": 149808873
       }
+    },
+    {
+      "delta_from_previous_week": {
+        "declared_artifact_count": 0,
+        "public_artifact_bytes": -44843,
+        "query_partition_count": 0,
+        "static_asset_bytes": -44843,
+        "static_asset_count": 0
+      },
+      "iso_week": "2026-W52",
+      "observed_on": "2026-12-21",
+      "public_artifacts": {
+        "declared_artifact_count": 423,
+        "groups": {
+          "bootstrap": {
+            "artifact_count": 7,
+            "total_bytes": 5781709
+          },
+          "events": {
+            "artifact_count": 18,
+            "total_bytes": 6028751
+          },
+          "market": {
+            "artifact_count": 28,
+            "total_bytes": 30315126
+          },
+          "roles": {
+            "artifact_count": 3,
+            "total_bytes": 3385086
+          },
+          "timelines": {
+            "artifact_count": 367,
+            "total_bytes": 101456191
+          }
+        },
+        "largest_artifact": {
+          "bytes": 4537243,
+          "group": "timelines",
+          "path": "partitions/timelines/exec-donald-j-trump.json"
+        },
+        "query_partition_count": 416,
+        "query_partition_total_bytes": 141185154,
+        "total_bytes": 146966863
+      },
+      "source": {
+        "dataset_version": "seed-v1",
+        "manifest_sha256": "a793b4a3df3c26add10e1c105dab4f1276d8879a81713e25431966ea00a487b9"
+      },
+      "static_assets": {
+        "asset_count": 440,
+        "largest_asset": {
+          "bytes": 4537243,
+          "path": "data/partitions/timelines/exec-donald-j-trump.json"
+        },
+        "total_bytes": 149764030
+      }
     }
   ]
 }

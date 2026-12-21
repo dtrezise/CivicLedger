@@ -196,7 +196,7 @@
     "summary": {
       "crypto_trade_count": 125,
       "default_official_count": 3,
-      "event_count": 6124,
+      "event_count": 6113,
       "house_ptr_document_count": 7726,
       "house_ptr_out_of_service_trade_count": 13,
       "house_ptr_parser_preview_transaction_count": 55408,
@@ -211,7 +211,7 @@
       "senate_ptr_parser_preview_transaction_count": 14210,
       "senate_ptr_timeline_transaction_count": 14209,
       "trade_cluster_count": 3513,
-      "trade_context_candidate_count": 23139,
+      "trade_context_candidate_count": 23102,
       "trade_count": 76783
     },
     "trade_context_methodology": {
@@ -252,7 +252,7 @@
   "disclosure_pipeline": {
     "amendment_reconciliation": {
       "context_label": "Document-level amendment reconciliation retains every official filing. Links are annotations supported by explicit source fields, official report dates, and transaction signatures when available; no source record is overwritten.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "reconciliation_policy": {
         "automatic_trade_suppression_allowed": false,
         "destructive_merge_allowed": false,
@@ -339,7 +339,7 @@
         }
       ],
       "context_label": "Completeness dashboard tracks source-backed role scope, queued source searches, raw archived documents, and reviewed public trade rows by branch, term, and source.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "rows": [
         {
           "archived_raw_document_count": 1,
@@ -797,7 +797,7 @@
     },
     "ingestion_queue": {
       "context_label": "Branch-aware queue for raw disclosure retrieval and review. Queue rows are not trade records; public trade rows require raw document archive, parser output, and reviewer promotion.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "schema_version": "disclosure-ingestion-queue-v2",
       "summary": {
         "counts_by_branch": {
@@ -841,7 +841,7 @@
     },
     "ocr_priority_batches": {
       "context_label": "Deterministic metadata-only priority batches for official image disclosures. No OCR text or transaction content is inferred or fabricated.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "priority_policy": {
         "batch_size_per_chamber": 50,
         "house_evidence": [
@@ -876,7 +876,7 @@
     },
     "ocr_results": {
       "context_label": "Official-source OCR evidence requiring human review. OCR text is not a reviewed transaction record.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "ocr_engine": "tesseract 5.5.0",
       "schema_version": "disclosure-ocr-results-manifest-v2",
       "summary": {
@@ -2319,7 +2319,7 @@
         }
       ],
       "context_label": "Production trade promotion gate. Rows appear only after official source provenance, hashes, parser quality, identity, and explicit human review evidence all pass.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "production_ready_raw_documents": [],
       "public_trade_rows": [],
       "schema_version": "production-trade-promotions-v1",
@@ -2386,7 +2386,7 @@
             }
           ],
           "retrieval_mode": "direct_public_sample",
-          "retrieved_at": "2026-12-19T15:40:38+00:00",
+          "retrieved_at": "2026-12-21T19:59:21+00:00",
           "review_required_before_public_trade": true,
           "source_id": "oge-individual-disclosures",
           "source_status": "downloadable_public_sample",
@@ -2530,7 +2530,7 @@
           "source_url": "https://www.oge.gov/web/oge.nsf/Officials%20Individual%20Disclosures%20Search%20Collection?OpenForm="
         }
       ],
-      "generated_at": "2026-12-19T15:40:39+00:00",
+      "generated_at": "2026-12-21T19:59:22+00:00",
       "schema_version": "raw-document-archive-index-v1",
       "summary": {
         "archived_document_count": 1,
@@ -2546,7 +2546,7 @@
         {
           "access_acknowledgement_required": false,
           "access_mode": "public_portal",
-          "batch_id": "house-financial-disclosure:first-pass:2026-12-19",
+          "batch_id": "house-financial-disclosure:first-pass:2026-12-21",
           "batch_status": "ready_for_official_source_search",
           "branch": "Legislative",
           "candidate_count": 24,
@@ -3296,7 +3296,7 @@
               "state": "MO"
             }
           ],
-          "generated_at": "2026-12-19",
+          "generated_at": "2026-12-21",
           "instruction": "Use House Clerk disclosure search for the named member and current Congress, then archive raw PDF before parsing.",
           "review_required_before_public_trade": true,
           "rights_note": "The House search page states statutory restrictions on use of financial disclosure information and notes redaction of certain personally identifiable information. CivicLedger must preserve this notice before ingesting or exporting records.",
@@ -3309,7 +3309,7 @@
         {
           "access_acknowledgement_required": true,
           "access_mode": "public_portal_acknowledged",
-          "batch_id": "senate-public-financial-disclosure:first-pass:2026-12-19",
+          "batch_id": "senate-public-financial-disclosure:first-pass:2026-12-21",
           "batch_status": "blocked_pending_human_access_acknowledgement",
           "branch": "Legislative",
           "candidate_count": 24,
@@ -4035,7 +4035,7 @@
               "state": "AK"
             }
           ],
-          "generated_at": "2026-12-19",
+          "generated_at": "2026-12-21",
           "instruction": "After source terms are acknowledged, search the Senate public disclosure system for the named senator and archive raw reports before parsing.",
           "review_required_before_public_trade": true,
           "rights_note": "The Senate public disclosure page identifies the Senate Public Financial Disclosure Database as the public search entry point and describes STOCK Act transaction reporting for Senators and senior staff.",
@@ -4048,7 +4048,7 @@
         {
           "access_acknowledgement_required": true,
           "access_mode": "direct_public_document_or_acknowledged_portal",
-          "batch_id": "oge-individual-disclosures:first-pass:2026-12-19",
+          "batch_id": "oge-individual-disclosures:first-pass:2026-12-21",
           "batch_status": "blocked_pending_human_access_acknowledgement",
           "branch": "Executive",
           "candidate_count": 24,
@@ -4736,7 +4736,7 @@
               "state": null
             }
           ],
-          "generated_at": "2026-12-19",
+          "generated_at": "2026-12-21",
           "instruction": "Search OGE individual disclosures by official name; archive released 278e or 278-T files before parser review.",
           "review_required_before_public_trade": true,
           "rights_note": "OGE displays statutory restrictions on obtaining or using public financial disclosure reports, including restrictions on unlawful, commercial, credit-rating, and solicitation uses. CivicLedger must preserve this notice before ingestion, export, or share-card use.",
@@ -4749,7 +4749,7 @@
         {
           "access_acknowledgement_required": true,
           "access_mode": "public_portal_acknowledged",
-          "batch_id": "judicial-financial-disclosure:first-pass:2026-12-19",
+          "batch_id": "judicial-financial-disclosure:first-pass:2026-12-21",
           "batch_status": "blocked_pending_human_access_acknowledgement",
           "branch": "Judicial",
           "candidate_count": 24,
@@ -5451,7 +5451,7 @@
               "state": null
             }
           ],
-          "generated_at": "2026-12-19",
+          "generated_at": "2026-12-21",
           "instruction": "After judiciary access terms are acknowledged, request/search JEFS records by judge name and court before parser review.",
           "review_required_before_public_trade": true,
           "rights_note": "The judicial database requires requester information and acknowledgement of statutory access and use restrictions. CivicLedger must not automate around those access requirements.",
@@ -5463,7 +5463,7 @@
         }
       ],
       "context_label": "First-pass retrieval batches select real source-backed officials from the disclosure queue. They do not bypass official access acknowledgements and do not create public trade rows.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "schema_version": "disclosure-retrieval-batches-v1",
       "summary": {
         "batch_count": 4,
@@ -5477,7 +5477,7 @@
     },
     "reviewed_promotions": {
       "context_label": "Systematic parser-preview evidence review. A row is promoted only when official-source, hash, identity, parser-quality, and explicit human review criteria all pass.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "promotions": [],
       "schema_version": "reviewed-disclosure-promotions-v2",
       "summary": {
@@ -5575,14 +5575,14 @@
         }
       ],
       "context_label": "Scheduled stale-source alerts for current officials and live source lanes. Warnings identify work queues; they are not allegations or trade findings.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "schema_version": "source-staleness-alerts-v1",
       "summary": {
         "alert_count": 8,
         "current_queue_item_count": 1381,
         "data_drift_count": 6,
         "high_alert_count": 0,
-        "measured_refresh_count": 144,
+        "measured_refresh_count": 145,
         "open_warning_count": 6,
         "reviewed_public_trade_count": 0,
         "source_failure_count": 36
@@ -5597,7 +5597,7 @@
       "review_required_before_public_trade": true,
       "sections_kept_semantically_separate": true
     },
-    "generated_at": "2026-12-19",
+    "generated_at": "2026-12-21",
     "interpretation_boundary": "Roster coverage and an empty document list do not establish that an official filed no report or made no reportable transaction.",
     "schema_version": "executive-oge-disclosure-manifest-v1",
     "source": {
@@ -5618,10 +5618,10 @@
       "role_count": 77
     }
   },
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-21",
   "house_disclosures": {
     "index": {
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "schema_version": "house-disclosure-index-v1",
       "scope": {
         "document_scope": "Member periodic transaction reports indexed by the House Clerk",
@@ -5637,7 +5637,7 @@
       "summary": {
         "ambiguous_member_ptr_document_count": 0,
         "filing_type_counts": {
-          "A": 3596,
+          "A": 3598,
           "B": 25,
           "C": 10465,
           "D": 2396,
@@ -5656,13 +5656,13 @@
         "public_production_trade_count": 0,
         "review_required_before_public_trade": true,
         "source_index_count": 18,
-        "source_index_row_count": 41744,
+        "source_index_row_count": 41746,
         "unmatched_member_ptr_document_count": 2
       }
     },
     "transactions_manifest": {
       "context_label": "Official House Clerk PTR parser previews. Every row remains review-gated and is not a reviewed public-production trade. Image-only filings are reported as OCR required.",
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "latest_batch_failures": [],
       "schema_version": "house-ptr-transactions-manifest-v2",
       "source": {
@@ -5707,7 +5707,7 @@
         "duplicate_candidate_group_count": 1178,
         "duplicate_candidate_transaction_count": 2508,
         "latest_batch_error_count": 0,
-        "latest_batch_selected_document_count": 2,
+        "latest_batch_selected_document_count": 0,
         "official_count": 303,
         "parser_preview_transaction_count": 55408,
         "processed_document_count": 7726,
@@ -5723,7 +5723,7 @@
           "path": "data/disclosures/house_ptr/2015.json",
           "processed_document_count": 720,
           "public_production_trade_count": 0,
-          "sha256": "b21f04db72d1de8ae95084d1c9d23417ab7e15e529b33ac4ca83b5e3e06b6cac"
+          "sha256": "e1f7afcd02fcc9b6942de6a42fc969bc15d1dc8b887657890f9c8deea62d29a5"
         },
         "2016": {
           "bytes": 6080108,
@@ -5732,7 +5732,7 @@
           "path": "data/disclosures/house_ptr/2016.json",
           "processed_document_count": 765,
           "public_production_trade_count": 0,
-          "sha256": "1706e98b0694a44d8bff17d011c99caf5096d7d2278b65fb965788afa5c30ee2"
+          "sha256": "0c7cfe67a0cf155336f088750ec1dde6c0a1229ff4e3dbb3c928b63619b3e42a"
         },
         "2017": {
           "bytes": 6018841,
@@ -5741,7 +5741,7 @@
           "path": "data/disclosures/house_ptr/2017.json",
           "processed_document_count": 800,
           "public_production_trade_count": 0,
-          "sha256": "5c9e24c7439209054bcff4a8656bd22450da59e6c842c5cc008eb8b5492949df"
+          "sha256": "226d601de4eaf948719b0256a7a4a5aa2feda1c9cdc78c7797a45a3076daca4a"
         },
         "2018": {
           "bytes": 6574108,
@@ -5750,7 +5750,7 @@
           "path": "data/disclosures/house_ptr/2018.json",
           "processed_document_count": 830,
           "public_production_trade_count": 0,
-          "sha256": "b0f47d3557cd0fcd9d7d06d3730386d805a5e3354db2757502561705d9ded748"
+          "sha256": "59d8bddf1f0dd2a08ac7b86784809dc1e48ae4f729a9228b2430b8a54753a4a2"
         },
         "2019": {
           "bytes": 7496624,
@@ -5759,7 +5759,7 @@
           "path": "data/disclosures/house_ptr/2019.json",
           "processed_document_count": 681,
           "public_production_trade_count": 0,
-          "sha256": "b046a42085f1ede40fe14dc4cc73ecc3e3b56f8cee0b9d1815d48c4508f8e65f"
+          "sha256": "3d16f018a27f5feb89cac679434ca3111281a54a4f3935b06142521d7f37fb59"
         },
         "2020": {
           "bytes": 9793319,
@@ -5768,7 +5768,7 @@
           "path": "data/disclosures/house_ptr/2020.json",
           "processed_document_count": 732,
           "public_production_trade_count": 0,
-          "sha256": "88263302b7863e6822a53c1d75dde9664e07ad254ab07c16a6963a49afae9864"
+          "sha256": "0003ae264dfe9775ddddfb3be6592a4ee1504bdde107eca7522aef2155d75466"
         },
         "2021": {
           "bytes": 7312091,
@@ -5777,7 +5777,7 @@
           "path": "data/disclosures/house_ptr/2021.json",
           "processed_document_count": 668,
           "public_production_trade_count": 0,
-          "sha256": "918123b92234f2f5135187e6043d067b42705c673fbba308b3cafd96f1f71809"
+          "sha256": "2c6bbaec0adcc2efa63ca0433a49a34f009c6c8b807d1f2c9cbef6dacbb91f0b"
         },
         "2022": {
           "bytes": 5202670,
@@ -5786,7 +5786,7 @@
           "path": "data/disclosures/house_ptr/2022.json",
           "processed_document_count": 623,
           "public_production_trade_count": 0,
-          "sha256": "428bc90ed9b36393ea0822372eea92c84a8a961ce03e89cdb19ff2b932fcbd3e"
+          "sha256": "543b7ff0fbf14ff1993f20d27cb53f9409cb70b7157f817853eca33a714ad658"
         },
         "2023": {
           "bytes": 5621080,
@@ -5795,7 +5795,7 @@
           "path": "data/disclosures/house_ptr/2023.json",
           "processed_document_count": 457,
           "public_production_trade_count": 0,
-          "sha256": "68f69843faeb3fff3d1e8fd651b3caef6e5acfa6aa7a0aa4f1e5307c256bdcec"
+          "sha256": "6ce259e16cadfc6fdfd8ad4045c881d638715fe1d15b1713ad47c8e7d0f893bb"
         },
         "2024": {
           "bytes": 3890270,
@@ -5804,7 +5804,7 @@
           "path": "data/disclosures/house_ptr/2024.json",
           "processed_document_count": 449,
           "public_production_trade_count": 0,
-          "sha256": "14635307cfcf6392ae66a712814b11e75d7a84a32beb208bafbada4abbbe34a7"
+          "sha256": "db6f09e5288c8480050ebcb3feb982347d71ec74a0f4eb04d60ffadfd43c2a55"
         },
         "2025": {
           "bytes": 9627883,
@@ -5813,7 +5813,7 @@
           "path": "data/disclosures/house_ptr/2025.json",
           "processed_document_count": 497,
           "public_production_trade_count": 0,
-          "sha256": "2c34f360753a8e9056fa890b1b595f698609568fb6108c5fec666d09a2272807"
+          "sha256": "682d31a8540908b45c445e8a0fa72ce7eec6647d4af5af8c7500170862ea620a"
         },
         "2026": {
           "bytes": 6010308,
@@ -5822,7 +5822,7 @@
           "path": "data/disclosures/house_ptr/2026.json",
           "processed_document_count": 504,
           "public_production_trade_count": 0,
-          "sha256": "ee2f13d70109c80600e10dcaec22cb1155ffc8ef68071512f71198bc929f3850"
+          "sha256": "b918ff99a0ea583fec15501890bfe05ccfc8f18cce87d896ac0b4ca075aab87c"
         }
       }
     }
@@ -5836,12 +5836,12 @@
       "review_required_before_public_trade": true,
       "terms_acknowledgement_required": true
     },
-    "generated_at": "2026-12-19",
+    "generated_at": "2026-12-21",
     "interpretation_boundary": "This manifest measures roster and service-year research coverage only. It does not assert that a report exists, that a report was required, or that an official did or did not make reportable transactions.",
     "schema_version": "judicial-disclosure-manifest-v1",
     "source": {
       "portal_url": "https://pub.jefs.uscourts.gov/",
-      "roster_sha256": "bc04cb9f1cff634a156a699dc47cc914b5d24d04e21c7eb87e2205ffdd56e806",
+      "roster_sha256": "39bb2df2b11c3cb03a324c27a58307ef1959cb44deef1cab6f1a54768e729796",
       "roster_source": "Federal Judicial Center Article III service data",
       "source_id": "judicial-financial-disclosure",
       "source_tier": "official"
@@ -5963,12 +5963,12 @@
   "schema_version": "civicledger-static-compat-v2",
   "senate_disclosures": {
     "index": {
-      "generated_at": "2026-12-19",
+      "generated_at": "2026-12-21",
       "schema_version": "senate-disclosure-index-v1",
       "scope": {
         "coverage_mode": "all_111th_119th_senators",
         "document_scope": "Senator and former-Senator periodic transaction reports",
-        "query_end_date": "2026-12-19",
+        "query_end_date": "2026-12-21",
         "query_start_date": "2012-01-01",
         "roster_congress_end": 119,
         "roster_congress_start": 111,
@@ -6231,7 +6231,7 @@
     "crypto_price_point_count": 14215,
     "disclosure_queue_item_count": 5929,
     "entity_quality_issue_count": 7473,
-    "event_count": 4436,
+    "event_count": 4425,
     "executive_oge_indexed_document_count": 19,
     "executive_oge_manifest_official_count": 72,
     "executive_oge_manifest_role_count": 77,
@@ -6261,7 +6261,7 @@
     "macro_series_count": 6,
     "market_price_point_count": 93465,
     "market_price_provider": "Tiingo",
-    "normalized_source_snapshot_count": 10751,
+    "normalized_source_snapshot_count": 10729,
     "ocr_completed_document_count": 50,
     "ocr_processed_page_count": 307,
     "official_count": 367,
@@ -6271,7 +6271,7 @@
     "presidential_oge_parser_preview_transaction_count": 7182,
     "presidential_oge_public_production_trade_count": 0,
     "presidential_oge_source_status_count": 4,
-    "primary_source_context_record_count": 4155,
+    "primary_source_context_record_count": 4145,
     "public_official_role_count": 5951,
     "public_official_role_counts_by_branch": {
       "Executive": 77,
@@ -6305,7 +6305,7 @@
     "senate_ptr_parser_preview_transaction_count": 14210,
     "senate_ptr_processed_document_count": 2116,
     "senate_ptr_timeline_official_count": 66,
-    "source_ingested_federal_event_count": 1728,
+    "source_ingested_federal_event_count": 1718,
     "tracked_public_official_count": 2192,
     "trade_count": 134
   }
