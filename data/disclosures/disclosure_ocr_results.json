@@ -1,42 +1,9 @@
 {
   "context_label": "Official-source OCR evidence requiring human review. OCR text is not a reviewed transaction record.",
   "failures": [],
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "ocr_engine": "tesseract 5.5.0",
   "records": [
-    {
-      "chamber": "House",
-      "character_count": 6678,
-      "document_id": "house-ptr-2026-9115820",
-      "field_label_confidence": {
-        "amount": 0.2997,
-        "asset": 0.3029,
-        "notification_date": 0.3029,
-        "owner": 0.0,
-        "transaction_date": 0.3977,
-        "transaction_type": 0.2997
-      },
-      "filing_date": "2026-05-04",
-      "human_review_required": true,
-      "mean_layout_confidence": 0.8333,
-      "mean_ocr_confidence": 0.3977,
-      "mean_page_quality_score": 50.87,
-      "mean_review_quality_score": 0.5087,
-      "minimum_page_quality_score": 45.25,
-      "official_id": "congress:M001157",
-      "official_name": "Michael T. McCaul",
-      "page_count": 4,
-      "page_review_status_counts": {
-        "low_quality_ocr_review_required": 4
-      },
-      "processing_status": "ocr_low_quality_review_required",
-      "readable_page_count": 0,
-      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9115820.json",
-      "result_sha256": "d752efd3a4036be9554f351c518b8f7b9f7149de898ba74d0b8467c1c5dd824e",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115820.pdf",
-      "transaction_rows_created": 0,
-      "word_count": 1200
-    },
     {
       "chamber": "House",
       "character_count": 12358,
@@ -102,142 +69,6 @@
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115811.pdf",
       "transaction_rows_created": 0,
       "word_count": 289
-    },
-    {
-      "chamber": "House",
-      "character_count": 2843,
-      "document_id": "house-ptr-2026-9115812",
-      "field_label_confidence": {
-        "amount": 0.5758,
-        "asset": 0.5758,
-        "notification_date": 0.5758,
-        "owner": 0.0,
-        "transaction_date": 0.5758,
-        "transaction_type": 0.5758
-      },
-      "filing_date": "2026-05-06",
-      "human_review_required": true,
-      "mean_layout_confidence": 0.8333,
-      "mean_ocr_confidence": 0.5758,
-      "mean_page_quality_score": 69.02,
-      "mean_review_quality_score": 0.6902,
-      "minimum_page_quality_score": 60.62,
-      "official_id": "congress:H001086",
-      "official_name": "Diana Harshbarger",
-      "page_count": 2,
-      "page_review_status_counts": {
-        "low_quality_ocr_review_required": 1,
-        "usable_ocr_review_required": 1
-      },
-      "processing_status": "ocr_partial_review_required",
-      "readable_page_count": 1,
-      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9115812.json",
-      "result_sha256": "2c2abe420c3cdf5bfac1ed7b03ccbb13232cfafddcc850938641eceedc3e0994",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115812.pdf",
-      "transaction_rows_created": 0,
-      "word_count": 531
-    },
-    {
-      "chamber": "House",
-      "character_count": 2620,
-      "document_id": "house-ptr-2026-9115813",
-      "field_label_confidence": {
-        "amount": 0.5591,
-        "asset": 0.5591,
-        "notification_date": 0.3974,
-        "owner": 0.0,
-        "transaction_date": 0.5591,
-        "transaction_type": 0.5591
-      },
-      "filing_date": "2026-05-06",
-      "human_review_required": true,
-      "mean_layout_confidence": 0.8333,
-      "mean_ocr_confidence": 0.5591,
-      "mean_page_quality_score": 66.68,
-      "mean_review_quality_score": 0.6668,
-      "minimum_page_quality_score": 56.88,
-      "official_id": "congress:H001086",
-      "official_name": "Diana Harshbarger",
-      "page_count": 2,
-      "page_review_status_counts": {
-        "low_quality_ocr_review_required": 1,
-        "usable_ocr_review_required": 1
-      },
-      "processing_status": "ocr_partial_review_required",
-      "readable_page_count": 1,
-      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9115813.json",
-      "result_sha256": "9711a98e6c6fda6002a009f3e68c57fd44f3a3189245f8a93bcefbd649442422",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115813.pdf",
-      "transaction_rows_created": 0,
-      "word_count": 498
-    },
-    {
-      "chamber": "House",
-      "character_count": 2549,
-      "document_id": "house-ptr-2026-9115814",
-      "field_label_confidence": {
-        "amount": 0.5764,
-        "asset": 0.5764,
-        "notification_date": 0.5764,
-        "owner": 0.0,
-        "transaction_date": 0.5764,
-        "transaction_type": 0.5764
-      },
-      "filing_date": "2026-05-06",
-      "human_review_required": true,
-      "mean_layout_confidence": 0.8333,
-      "mean_ocr_confidence": 0.5764,
-      "mean_page_quality_score": 67.71,
-      "mean_review_quality_score": 0.6771,
-      "minimum_page_quality_score": 59.04,
-      "official_id": "congress:H001086",
-      "official_name": "Diana Harshbarger",
-      "page_count": 2,
-      "page_review_status_counts": {
-        "low_quality_ocr_review_required": 1,
-        "usable_ocr_review_required": 1
-      },
-      "processing_status": "ocr_partial_review_required",
-      "readable_page_count": 1,
-      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9115814.json",
-      "result_sha256": "c7b8f6ccc71dc83547d725c095ef724bbc72266c82f0de5949c5ab3d980747d8",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115814.pdf",
-      "transaction_rows_created": 0,
-      "word_count": 464
-    },
-    {
-      "chamber": "House",
-      "character_count": 2584,
-      "document_id": "house-ptr-2026-9115815",
-      "field_label_confidence": {
-        "amount": 0.5403,
-        "asset": 0.5403,
-        "notification_date": 0.5403,
-        "owner": 0.0,
-        "transaction_date": 0.5403,
-        "transaction_type": 0.5403
-      },
-      "filing_date": "2026-05-06",
-      "human_review_required": true,
-      "mean_layout_confidence": 0.8333,
-      "mean_ocr_confidence": 0.5403,
-      "mean_page_quality_score": 66.15,
-      "mean_review_quality_score": 0.6615,
-      "minimum_page_quality_score": 55.32,
-      "official_id": "congress:H001086",
-      "official_name": "Diana Harshbarger",
-      "page_count": 2,
-      "page_review_status_counts": {
-        "low_quality_ocr_review_required": 1,
-        "usable_ocr_review_required": 1
-      },
-      "processing_status": "ocr_partial_review_required",
-      "readable_page_count": 1,
-      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9115815.json",
-      "result_sha256": "391e85bb2e130dca4aba3b0c84a1fe612837e602d2ed7abe92f075c4a1a88057",
-      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115815.pdf",
-      "transaction_rows_created": 0,
-      "word_count": 473
     },
     {
       "chamber": "House",
@@ -1677,6 +1508,172 @@
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
       "transaction_rows_created": 0,
       "word_count": 5326
+    },
+    {
+      "chamber": "House",
+      "character_count": 3758,
+      "document_id": "house-ptr-2026-9116446",
+      "field_label_confidence": {
+        "amount": 0.5561,
+        "asset": 0.5561,
+        "notification_date": 0.5561,
+        "owner": 0.0,
+        "transaction_date": 0.5561,
+        "transaction_type": 0.4711
+      },
+      "filing_date": "2026-12-14",
+      "human_review_required": true,
+      "mean_layout_confidence": 0.8067,
+      "mean_ocr_confidence": 0.5561,
+      "mean_page_quality_score": 61.95,
+      "mean_review_quality_score": 0.6195,
+      "minimum_page_quality_score": 51.16,
+      "official_id": "congress:H001086",
+      "official_name": "Diana Harshbarger",
+      "page_count": 2,
+      "page_review_status_counts": {
+        "low_quality_ocr_review_required": 2
+      },
+      "processing_status": "ocr_low_quality_review_required",
+      "readable_page_count": 0,
+      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9116446.json",
+      "result_sha256": "b8d0c40a77ebfdfa583830e16061430fdddd1854510fcf8bc27e04e53457cc8c",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+      "transaction_rows_created": 0,
+      "word_count": 292
+    },
+    {
+      "chamber": "House",
+      "character_count": 1783,
+      "document_id": "house-ptr-2026-9116447",
+      "field_label_confidence": {
+        "amount": 0.4636,
+        "asset": 0.4636,
+        "notification_date": 0.4636,
+        "owner": 0.0,
+        "transaction_date": 0.4636,
+        "transaction_type": 0.3893
+      },
+      "filing_date": "2026-12-14",
+      "human_review_required": true,
+      "mean_layout_confidence": 0.8196,
+      "mean_ocr_confidence": 0.4636,
+      "mean_page_quality_score": 55.81,
+      "mean_review_quality_score": 0.5581,
+      "minimum_page_quality_score": 49.8,
+      "official_id": "congress:H001086",
+      "official_name": "Diana Harshbarger",
+      "page_count": 2,
+      "page_review_status_counts": {
+        "low_quality_ocr_review_required": 2
+      },
+      "processing_status": "ocr_low_quality_review_required",
+      "readable_page_count": 0,
+      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9116447.json",
+      "result_sha256": "9bb88caa3936990390b460bddbb7d982179744a7cf0e89b651066442c59cb5a1",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+      "transaction_rows_created": 0,
+      "word_count": 373
+    },
+    {
+      "chamber": "House",
+      "character_count": 4203,
+      "document_id": "house-ptr-2026-9116448",
+      "field_label_confidence": {
+        "amount": 0.5496,
+        "asset": 0.5496,
+        "notification_date": 0.5496,
+        "owner": 0.0,
+        "transaction_date": 0.5496,
+        "transaction_type": 0.4509
+      },
+      "filing_date": "2026-12-14",
+      "human_review_required": true,
+      "mean_layout_confidence": 0.7895,
+      "mean_ocr_confidence": 0.5496,
+      "mean_page_quality_score": 64.55,
+      "mean_review_quality_score": 0.6454,
+      "minimum_page_quality_score": 62.58,
+      "official_id": "congress:H001086",
+      "official_name": "Diana Harshbarger",
+      "page_count": 2,
+      "page_review_status_counts": {
+        "low_quality_ocr_review_required": 1,
+        "usable_ocr_review_required": 1
+      },
+      "processing_status": "ocr_partial_review_required",
+      "readable_page_count": 1,
+      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9116448.json",
+      "result_sha256": "3f5d18bc96968bb037400679f780d30e21e2d23f2c466327b61f53ff5458342b",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+      "transaction_rows_created": 0,
+      "word_count": 305
+    },
+    {
+      "chamber": "House",
+      "character_count": 1394,
+      "document_id": "house-ptr-2026-9116449",
+      "field_label_confidence": {
+        "amount": 0.6436,
+        "asset": 0.6436,
+        "notification_date": 0.6436,
+        "owner": 0.0,
+        "transaction_date": 0.6436,
+        "transaction_type": 0.6436
+      },
+      "filing_date": "2026-12-14",
+      "human_review_required": true,
+      "mean_layout_confidence": 0.8333,
+      "mean_ocr_confidence": 0.6436,
+      "mean_page_quality_score": 72.89,
+      "mean_review_quality_score": 0.7289,
+      "minimum_page_quality_score": 72.89,
+      "official_id": "congress:M000317",
+      "official_name": "Nicole Malliotakis",
+      "page_count": 1,
+      "page_review_status_counts": {
+        "usable_ocr_review_required": 1
+      },
+      "processing_status": "ocr_complete_review_required",
+      "readable_page_count": 1,
+      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9116449.json",
+      "result_sha256": "42066fa5b334271b8767a4ce56c44e2caf9742f4f235bde17c5dfb292137f981",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+      "transaction_rows_created": 0,
+      "word_count": 288
+    },
+    {
+      "chamber": "House",
+      "character_count": 3092,
+      "document_id": "house-ptr-2026-9116452",
+      "field_label_confidence": {
+        "amount": 0.7456,
+        "asset": 0.7456,
+        "notification_date": 0.7456,
+        "owner": 0.0,
+        "transaction_date": 0.7456,
+        "transaction_type": 0.7456
+      },
+      "filing_date": "2026-12-16",
+      "human_review_required": true,
+      "mean_layout_confidence": 0.8333,
+      "mean_ocr_confidence": 0.7456,
+      "mean_page_quality_score": 79.18,
+      "mean_review_quality_score": 0.7918,
+      "minimum_page_quality_score": 79.18,
+      "official_id": "congress:K000392",
+      "official_name": "David Kustoff",
+      "page_count": 1,
+      "page_review_status_counts": {
+        "usable_ocr_review_required": 1
+      },
+      "processing_status": "ocr_complete_review_required",
+      "readable_page_count": 1,
+      "result_path": "data/disclosures/ocr_results/house-ptr-2026-9116452.json",
+      "result_sha256": "35c659b5864f94424267bbb3da1a2522b6d308f9a50bc2689c96273c3ddae7bd",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+      "transaction_rows_created": 0,
+      "word_count": 228
     }
   ],
   "schema_version": "disclosure-ocr-results-manifest-v2",
@@ -1693,18 +1690,18 @@
     },
     "failed_document_count": 0,
     "human_review_required_document_count": 50,
-    "ocr_character_count": 680235,
-    "ocr_word_count": 74096,
+    "ocr_character_count": 677191,
+    "ocr_word_count": 72416,
     "page_review_status_counts": {
       "high_quality_ocr_review_required": 1,
-      "low_quality_ocr_review_required": 268,
-      "usable_ocr_review_required": 38
+      "low_quality_ocr_review_required": 265,
+      "usable_ocr_review_required": 37
     },
-    "processed_page_count": 307,
+    "processed_page_count": 303,
     "processing_status_counts": {
-      "ocr_complete_review_required": 13,
-      "ocr_low_quality_review_required": 13,
-      "ocr_partial_review_required": 24
+      "ocr_complete_review_required": 15,
+      "ocr_low_quality_review_required": 14,
+      "ocr_partial_review_required": 21
     },
     "quality_dimensions": [
       "page_ocr_confidence",
@@ -1712,7 +1709,7 @@
       "field_label_confidence",
       "document_review_quality_score"
     ],
-    "readable_page_count": 39,
+    "readable_page_count": 38,
     "transaction_rows_created": 0
   }
 }

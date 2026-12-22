@@ -14,7 +14,7 @@
         "triggered_now": false
       },
       "total_static_bytes": {
-        "current": 149764030,
+        "current": 149878526,
         "rationale": "Marks the documented point where deploy and checkout weight require review.",
         "threshold": 524288000,
         "triggered_now": false
@@ -49,7 +49,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2900115,
+      "bytes": 2900116,
       "group": "timelines",
       "key": "congress:M001193",
       "path": "data/partitions/timelines/congress-m001193.json",
@@ -57,7 +57,7 @@
       "tier": "candidate"
     },
     {
-      "bytes": 2703909,
+      "bytes": 2705564,
       "group": "timelines",
       "key": "congress:C000174",
       "path": "data/partitions/timelines/congress-c000174.json",
@@ -87,20 +87,20 @@
       "bytes": 4537243,
       "path": "data/partitions/timelines/exec-donald-j-trump.json"
     },
-    "total_bytes": 149764030
+    "total_bytes": 149878526
   },
   "group_summary": {
     "events": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 18,
-      "total_bytes": 6028751
+      "total_bytes": 6041723
     },
     "market": {
       "candidate_bytes": 0,
       "candidate_count": 0,
       "partition_count": 28,
-      "total_bytes": 30315126
+      "total_bytes": 30334197
     },
     "roles": {
       "candidate_bytes": 2669264,
@@ -109,15 +109,15 @@
       "total_bytes": 3385086
     },
     "timelines": {
-      "candidate_bytes": 18629506,
+      "candidate_bytes": 18631162,
       "candidate_count": 6,
       "partition_count": 367,
-      "total_bytes": 101456191
+      "total_bytes": 101536807
     }
   },
   "large_bootstrap_artifacts_kept_static": [
     {
-      "bytes": 2430277,
+      "bytes": 2430274,
       "path": "data/partitions/officials-index.json",
       "rationale": "Bootstrap artifact remains static; compact it before considering an R2 dependency for initial load."
     }
@@ -136,9 +136,9 @@
   },
   "projected_static_footprint_if_candidates_moved": {
     "asset_count": 433,
-    "bytes_removed": 21298770,
+    "bytes_removed": 21300426,
     "candidate_count": 7,
-    "remaining_total_bytes": 128465260
+    "remaining_total_bytes": 128578100
   },
   "safety": {
     "activates_r2": false,
@@ -151,6 +151,6 @@
   "source": {
     "dataset_version": "seed-v1",
     "evaluated_query_partition_count": 416,
-    "manifest_sha256": "a793b4a3df3c26add10e1c105dab4f1276d8879a81713e25431966ea00a487b9"
+    "manifest_sha256": "47ff05a4e0030ed6723e3cd723f6ec3d33b104fb56acf39813365ff276dd9d88"
   }
 }

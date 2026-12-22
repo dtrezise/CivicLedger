@@ -1,10 +1,130 @@
 {
   "batches": [
     {
-      "backlog_document_count": 2017,
-      "batch_id": "house-ocr-highest-confidence-2026-12-21",
+      "backlog_document_count": 2022,
+      "batch_id": "house-ocr-highest-confidence-2026-12-22",
       "batch_status": "ready_for_ocr_processing",
       "candidates": [
+        {
+          "chamber": "House",
+          "document_id": "house-ptr-2026-9116452",
+          "eligibility_checks": {
+            "filer_identity_deterministically_matched": true,
+            "official_source_url": true,
+            "source_file_sha256_present": true,
+            "source_page_count_present": true
+          },
+          "eligible_for_ocr_batch": true,
+          "filing_date": "2026-12-16",
+          "ocr_content_present": false,
+          "official_id": "congress:K000392",
+          "official_name": "David Kustoff",
+          "priority_score": 100,
+          "priority_tier": "highest_confidence",
+          "processing_status": "metadata_prioritized_ocr_not_run",
+          "source_byte_count": 30524,
+          "source_file_sha256": "27d1f2b6429f54d308acc4d8949e10c3e6c8b14cc22643827b1d831a7792b1b7",
+          "source_id": "house-financial-disclosure",
+          "source_page_count": 1,
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+          "transaction_rows_created": 0
+        },
+        {
+          "chamber": "House",
+          "document_id": "house-ptr-2026-9116446",
+          "eligibility_checks": {
+            "filer_identity_deterministically_matched": true,
+            "official_source_url": true,
+            "source_file_sha256_present": true,
+            "source_page_count_present": true
+          },
+          "eligible_for_ocr_batch": true,
+          "filing_date": "2026-12-14",
+          "ocr_content_present": false,
+          "official_id": "congress:H001086",
+          "official_name": "Diana Harshbarger",
+          "priority_score": 100,
+          "priority_tier": "highest_confidence",
+          "processing_status": "metadata_prioritized_ocr_not_run",
+          "source_byte_count": 33671,
+          "source_file_sha256": "24b4ed462ffc5aea3666b8373826ded71ff9681bcc1da900d01f8e22a130ad70",
+          "source_id": "house-financial-disclosure",
+          "source_page_count": 2,
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+          "transaction_rows_created": 0
+        },
+        {
+          "chamber": "House",
+          "document_id": "house-ptr-2026-9116447",
+          "eligibility_checks": {
+            "filer_identity_deterministically_matched": true,
+            "official_source_url": true,
+            "source_file_sha256_present": true,
+            "source_page_count_present": true
+          },
+          "eligible_for_ocr_batch": true,
+          "filing_date": "2026-12-14",
+          "ocr_content_present": false,
+          "official_id": "congress:H001086",
+          "official_name": "Diana Harshbarger",
+          "priority_score": 100,
+          "priority_tier": "highest_confidence",
+          "processing_status": "metadata_prioritized_ocr_not_run",
+          "source_byte_count": 36839,
+          "source_file_sha256": "bebb9f0fa6f9ce7b63ae051630e8a2dc402994f689c075de79cea54644395503",
+          "source_id": "house-financial-disclosure",
+          "source_page_count": 2,
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+          "transaction_rows_created": 0
+        },
+        {
+          "chamber": "House",
+          "document_id": "house-ptr-2026-9116448",
+          "eligibility_checks": {
+            "filer_identity_deterministically_matched": true,
+            "official_source_url": true,
+            "source_file_sha256_present": true,
+            "source_page_count_present": true
+          },
+          "eligible_for_ocr_batch": true,
+          "filing_date": "2026-12-14",
+          "ocr_content_present": false,
+          "official_id": "congress:H001086",
+          "official_name": "Diana Harshbarger",
+          "priority_score": 100,
+          "priority_tier": "highest_confidence",
+          "processing_status": "metadata_prioritized_ocr_not_run",
+          "source_byte_count": 37755,
+          "source_file_sha256": "1806687d23e48775f77aeea2b533532f93240e772fac522d5def2d1d6c7f5207",
+          "source_id": "house-financial-disclosure",
+          "source_page_count": 2,
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+          "transaction_rows_created": 0
+        },
+        {
+          "chamber": "House",
+          "document_id": "house-ptr-2026-9116449",
+          "eligibility_checks": {
+            "filer_identity_deterministically_matched": true,
+            "official_source_url": true,
+            "source_file_sha256_present": true,
+            "source_page_count_present": true
+          },
+          "eligible_for_ocr_batch": true,
+          "filing_date": "2026-12-14",
+          "ocr_content_present": false,
+          "official_id": "congress:M000317",
+          "official_name": "Nicole Malliotakis",
+          "priority_score": 100,
+          "priority_tier": "highest_confidence",
+          "processing_status": "metadata_prioritized_ocr_not_run",
+          "source_byte_count": 26951,
+          "source_file_sha256": "2930b58d31935799dcfc3c5ea81f2c585ba98db81acb21dd6196d13a9ad249aa",
+          "source_id": "house-financial-disclosure",
+          "source_page_count": 1,
+          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+          "transaction_rows_created": 0
+        },
         {
           "chamber": "House",
           "document_id": "house-ptr-2026-9116437",
@@ -1084,143 +1204,23 @@
           "source_page_count": 1,
           "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115811.pdf",
           "transaction_rows_created": 0
-        },
-        {
-          "chamber": "House",
-          "document_id": "house-ptr-2026-9115812",
-          "eligibility_checks": {
-            "filer_identity_deterministically_matched": true,
-            "official_source_url": true,
-            "source_file_sha256_present": true,
-            "source_page_count_present": true
-          },
-          "eligible_for_ocr_batch": true,
-          "filing_date": "2026-05-06",
-          "ocr_content_present": false,
-          "official_id": "congress:H001086",
-          "official_name": "Diana Harshbarger",
-          "priority_score": 100,
-          "priority_tier": "highest_confidence",
-          "processing_status": "metadata_prioritized_ocr_not_run",
-          "source_byte_count": 54233,
-          "source_file_sha256": "f482dc24b86f6099b22cb2ad15cc400f63eefdaa54354e779832f6a337a962c8",
-          "source_id": "house-financial-disclosure",
-          "source_page_count": 2,
-          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115812.pdf",
-          "transaction_rows_created": 0
-        },
-        {
-          "chamber": "House",
-          "document_id": "house-ptr-2026-9115813",
-          "eligibility_checks": {
-            "filer_identity_deterministically_matched": true,
-            "official_source_url": true,
-            "source_file_sha256_present": true,
-            "source_page_count_present": true
-          },
-          "eligible_for_ocr_batch": true,
-          "filing_date": "2026-05-06",
-          "ocr_content_present": false,
-          "official_id": "congress:H001086",
-          "official_name": "Diana Harshbarger",
-          "priority_score": 100,
-          "priority_tier": "highest_confidence",
-          "processing_status": "metadata_prioritized_ocr_not_run",
-          "source_byte_count": 49946,
-          "source_file_sha256": "737955c7c26c497eda37f4378e1af51409b6231204a82d7ae2c3f25c10e0ae84",
-          "source_id": "house-financial-disclosure",
-          "source_page_count": 2,
-          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115813.pdf",
-          "transaction_rows_created": 0
-        },
-        {
-          "chamber": "House",
-          "document_id": "house-ptr-2026-9115814",
-          "eligibility_checks": {
-            "filer_identity_deterministically_matched": true,
-            "official_source_url": true,
-            "source_file_sha256_present": true,
-            "source_page_count_present": true
-          },
-          "eligible_for_ocr_batch": true,
-          "filing_date": "2026-05-06",
-          "ocr_content_present": false,
-          "official_id": "congress:H001086",
-          "official_name": "Diana Harshbarger",
-          "priority_score": 100,
-          "priority_tier": "highest_confidence",
-          "processing_status": "metadata_prioritized_ocr_not_run",
-          "source_byte_count": 50158,
-          "source_file_sha256": "fa5caf02b1b6d2b3238b28277a32fbfb0cdf1f452ee1e5246bf2a9719bdf04c6",
-          "source_id": "house-financial-disclosure",
-          "source_page_count": 2,
-          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115814.pdf",
-          "transaction_rows_created": 0
-        },
-        {
-          "chamber": "House",
-          "document_id": "house-ptr-2026-9115815",
-          "eligibility_checks": {
-            "filer_identity_deterministically_matched": true,
-            "official_source_url": true,
-            "source_file_sha256_present": true,
-            "source_page_count_present": true
-          },
-          "eligible_for_ocr_batch": true,
-          "filing_date": "2026-05-06",
-          "ocr_content_present": false,
-          "official_id": "congress:H001086",
-          "official_name": "Diana Harshbarger",
-          "priority_score": 100,
-          "priority_tier": "highest_confidence",
-          "processing_status": "metadata_prioritized_ocr_not_run",
-          "source_byte_count": 53255,
-          "source_file_sha256": "cd5d96fd9574074203021afd03aba9950b28199951a06a26d4c0d39b7a16c8ad",
-          "source_id": "house-financial-disclosure",
-          "source_page_count": 2,
-          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115815.pdf",
-          "transaction_rows_created": 0
-        },
-        {
-          "chamber": "House",
-          "document_id": "house-ptr-2026-9115820",
-          "eligibility_checks": {
-            "filer_identity_deterministically_matched": true,
-            "official_source_url": true,
-            "source_file_sha256_present": true,
-            "source_page_count_present": true
-          },
-          "eligible_for_ocr_batch": true,
-          "filing_date": "2026-05-04",
-          "ocr_content_present": false,
-          "official_id": "congress:M001157",
-          "official_name": "Michael T. McCaul",
-          "priority_score": 100,
-          "priority_tier": "highest_confidence",
-          "processing_status": "metadata_prioritized_ocr_not_run",
-          "source_byte_count": 112518,
-          "source_file_sha256": "e1254f953327174fe80a856137e386c3dea42aa58728d350105822bfabab6860",
-          "source_id": "house-financial-disclosure",
-          "source_page_count": 4,
-          "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115820.pdf",
-          "transaction_rows_created": 0
         }
       ],
       "chamber": "House",
-      "eligible_document_count": 2017,
+      "eligible_document_count": 2022,
       "priority_tier_counts": {
-        "highest_confidence": 2017
+        "highest_confidence": 2022
       },
       "processing_boundary": "metadata_only_no_ocr_content_generated",
-      "remaining_eligible_document_count": 1967,
+      "remaining_eligible_document_count": 1972,
       "selected_document_count": 50,
-      "selected_document_id_sha256": "212aa06d3c684c838a78871b9407916b663c323d24fef8f0bd642c6d00925754",
-      "selected_source_byte_count": 7978226,
-      "selected_source_page_count": 307
+      "selected_document_id_sha256": "0f215583085fb2ca0f21a10652a88e351114e331cbea3e40897b087d6f780af8",
+      "selected_source_byte_count": 7823856,
+      "selected_source_page_count": 303
     },
     {
       "backlog_document_count": 587,
-      "batch_id": "senate-ocr-highest-confidence-2026-12-21",
+      "batch_id": "senate-ocr-highest-confidence-2026-12-22",
       "batch_status": "ready_for_ocr_processing",
       "candidates": [],
       "chamber": "Senate",
@@ -1237,7 +1237,7 @@
     }
   ],
   "context_label": "Deterministic metadata-only priority batches for official image disclosures. No OCR text or transaction content is inferred or fabricated.",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "priority_policy": {
     "batch_size_per_chamber": 50,
     "house_evidence": [
@@ -1261,12 +1261,12 @@
   },
   "schema_version": "disclosure-ocr-priority-batches-v1",
   "summary": {
-    "backlog_document_count": 2604,
-    "eligible_document_count": 2017,
+    "backlog_document_count": 2609,
+    "eligible_document_count": 2022,
     "ocr_content_record_count": 0,
     "selected_document_count": 50,
-    "selected_source_byte_count": 7978226,
-    "selected_source_page_count": 307,
+    "selected_source_byte_count": 7823856,
+    "selected_source_page_count": 303,
     "transaction_rows_created": 0
   }
 }
