@@ -5,9 +5,9 @@
       "baseline_schema_version": "house-disclosure-index-v1",
       "baseline_summary_sha256": "a41c8f1355180c8aaf1ca23efb99c1c8cace62b1ede358c2f144dfae5ac66aff",
       "count_metric": "source_index_row_count",
-      "current_record_count": 41754,
+      "current_record_count": 41755,
       "current_schema_version": "house-disclosure-index-v1",
-      "current_summary_sha256": "acff1f1fe84cdc7ba43e4e57b7d72439e25e6d6cecd3efe6f01a19c14490284a",
+      "current_summary_sha256": "971f3914bbf42e4e9ebaf9fde88a0e690bb5783f8b9c7fdbf1babcfe8a6cb545",
       "path": "data/disclosures/house_disclosure_index.json",
       "source_id": "house-disclosure-index",
       "status": "changed"
@@ -17,9 +17,9 @@
       "baseline_schema_version": "house-ptr-transactions-manifest-v2",
       "baseline_summary_sha256": "92db9f44895ffd97d5148fdda7d37648edb184c283a3a0e1012d15d00bab0dba",
       "count_metric": "processed_document_count",
-      "current_record_count": 7733,
+      "current_record_count": 7734,
       "current_schema_version": "house-ptr-transactions-manifest-v2",
-      "current_summary_sha256": "e5cfadc93928e072787646df93b8c477f5cfd38df5a878d18e6f44125bc788dc",
+      "current_summary_sha256": "46e18d875d77916f33a5e69b4f75c14bf3a1472773955faadd9ef8361f5eb4ed",
       "path": "data/disclosures/house_ptr_transactions.json",
       "source_id": "house-ptr-transactions",
       "status": "changed"
@@ -73,7 +73,7 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
@@ -1402,6 +1402,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-12-22T17:37:51Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-12-23T17:43:06Z",
+        "duration_seconds": 856.0,
+        "failure_count": 0,
+        "run_id": "51394362690-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-12-23T17:28:50Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1629,8 +1638,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 147,
-    "refresh_run_count": 147,
+    "measured_refresh_count": 148,
+    "refresh_run_count": 148,
     "source_failure_count": 36
   }
 }

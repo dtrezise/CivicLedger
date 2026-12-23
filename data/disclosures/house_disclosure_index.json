@@ -765767,9 +765767,108 @@
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
       "state": "WA",
       "supersedes_document_id": null
+    },
+    {
+      "amendment_linkage_confidence": "none",
+      "amendment_reconciliation_action": "annotate_only",
+      "amendment_reconciliation_evidence": [],
+      "amendment_status": "no_explicit_amendment_reference",
+      "bioguide_id": "M001217",
+      "clerk_document_id": "20037985",
+      "district": "23",
+      "document_family_id": "house-family-92024cde8b915055f377",
+      "document_id": "house-ptr-2026-20037985",
+      "filer_name": "Hon. Jared Moskowitz",
+      "filing_date": "2026-12-21",
+      "filing_type_code": "P",
+      "filing_year": 2026,
+      "identity_candidates": [
+        {
+          "official_id": "congress:M001217",
+          "official_name": "Jared Moskowitz",
+          "reasons": [
+            "surname",
+            "first_name",
+            "district",
+            "state",
+            "active_on_filing_date"
+          ],
+          "score": 12
+        },
+        {
+          "official_id": "congress:B001257",
+          "official_name": "Gus M. Bilirakis",
+          "reasons": [
+            "state",
+            "active_on_filing_date"
+          ],
+          "score": 3
+        },
+        {
+          "official_id": "congress:B001260",
+          "official_name": "Vern Buchanan",
+          "reasons": [
+            "state",
+            "active_on_filing_date"
+          ],
+          "score": 3
+        },
+        {
+          "official_id": "congress:B001314",
+          "official_name": "Aaron Bean",
+          "reasons": [
+            "state",
+            "active_on_filing_date"
+          ],
+          "score": 3
+        },
+        {
+          "official_id": "congress:C001039",
+          "official_name": "Kat Cammack",
+          "reasons": [
+            "state",
+            "active_on_filing_date"
+          ],
+          "score": 3
+        }
+      ],
+      "identity_resolution": "deterministic_match",
+      "match_reasons": [
+        "surname",
+        "first_name",
+        "district",
+        "state",
+        "active_on_filing_date"
+      ],
+      "match_score": 12,
+      "match_status": "matched",
+      "official_id": "congress:M001217",
+      "official_name": "Jared Moskowitz",
+      "record_status": "official_house_index",
+      "report_type": "periodic_transaction_report",
+      "review_required_before_public_trade": true,
+      "source_id": "house-financial-disclosure",
+      "source_index_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.txt",
+      "source_record_preserved": true,
+      "source_row_metadata": {
+        "DocID": "20037985",
+        "FilingDate": "12/21/2026",
+        "FilingType": "P",
+        "First": "Jared",
+        "Last": "Moskowitz",
+        "Prefix": "Hon.",
+        "StateDst": "FL23",
+        "Suffix": "",
+        "Year": "2026"
+      },
+      "source_row_sha256": "c85f5debf39daf6dc852f83764919b8c31e253b18fd985b7b1f94544d5975a83",
+      "source_tier": "official",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+      "state": "FL",
+      "supersedes_document_id": null
     }
   ],
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "schema_version": "house-disclosure-index-v1",
   "scope": {
     "document_scope": "Member periodic transaction reports indexed by the House Clerk",
@@ -765920,10 +766019,10 @@
       "year": 2025
     },
     {
-      "byte_count": 99572,
-      "member_ptr_count": 511,
-      "row_count": 1946,
-      "sha256": "1ce757dd23acd99f4e6566468e05b8e427a3ee35f04ba00e9cf203d89e39e76c",
+      "byte_count": 99627,
+      "member_ptr_count": 512,
+      "row_count": 1947,
+      "sha256": "d32973fbe6b607ad4ce85650a78d781d3c6aa74eae9e5da508e752966e768235",
       "source_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.txt",
       "year": 2026
     }
@@ -765939,18 +766038,18 @@
       "G": 56,
       "H": 396,
       "O": 8160,
-      "P": 8517,
+      "P": 8518,
       "R": 3,
       "T": 630,
       "W": 1155,
       "X": 6313
     },
-    "matched_member_ptr_document_count": 7865,
-    "member_ptr_document_count": 7867,
+    "matched_member_ptr_document_count": 7866,
+    "member_ptr_document_count": 7868,
     "public_production_trade_count": 0,
     "review_required_before_public_trade": true,
     "source_index_count": 18,
-    "source_index_row_count": 41754,
+    "source_index_row_count": 41755,
     "unmatched_member_ptr_document_count": 2
   }
 }
