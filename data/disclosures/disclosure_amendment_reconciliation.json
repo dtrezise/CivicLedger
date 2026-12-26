@@ -1,6 +1,6 @@
 {
   "context_label": "Document-level amendment reconciliation retains every official filing. Links are annotations supported by explicit source fields, official report dates, and transaction signatures when available; no source record is overwritten.",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-26",
   "reconciliation_policy": {
     "automatic_trade_suppression_allowed": false,
     "destructive_merge_allowed": false,
@@ -14181,32 +14181,140 @@
       "source_tier": "official",
       "source_url": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
       "transaction_signature_count": 14
+    },
+    {
+      "amendment_status": "ambiguous_predecessor_candidates",
+      "candidate_supersedes_document_id": null,
+      "chamber": "Senate",
+      "document_family_id": "senate-family-3b0ce9d17de84444e4f0",
+      "document_id": "senate-ptr-faa857d3-c22a-44c7-ad42-79020a0f256c",
+      "filer_name": "John Boozman",
+      "filing_date": "2026-12-22",
+      "is_amendment": true,
+      "linkage_confidence": "ambiguous_scored_candidates",
+      "official_id": "congress:B001236",
+      "reconciliation_action": "annotate_only",
+      "reconciliation_evidence": [
+        {
+          "evidence_type": "official_title_marker",
+          "field": "portal_report_title",
+          "source_document_id": "senate-ptr-faa857d3-c22a-44c7-ad42-79020a0f256c",
+          "value": "Periodic Transaction Report for 12/22/2026 (Amendment 1)"
+        },
+        {
+          "candidate_count": 4,
+          "candidate_evidence": [
+            {
+              "amendment_filing_date": "2026-12-22",
+              "amendment_report_date": "2026-12-22",
+              "amendment_signature_count": 0,
+              "document_id": "senate-ptr-50c9381a-112f-41da-85d0-3ec7d3e1ef80",
+              "exact_report_date_match": true,
+              "exact_transaction_signature_overlap_count": 0,
+              "filing_date_day_gap": 0,
+              "predecessor_filing_date": "2026-12-22",
+              "predecessor_report_date": "2026-12-22",
+              "predecessor_signature_count": 0,
+              "reasons": [
+                "predecessor_within_45_days",
+                "same_filing_date",
+                "same_report_date_from_official_title"
+              ],
+              "score": 105.0,
+              "transaction_signature_jaccard_similarity": null
+            },
+            {
+              "amendment_filing_date": "2026-12-22",
+              "amendment_report_date": "2026-12-22",
+              "amendment_signature_count": 0,
+              "document_id": "senate-ptr-9285785f-5c74-4160-b9cb-6a3d8d364f9f",
+              "exact_report_date_match": true,
+              "exact_transaction_signature_overlap_count": 0,
+              "filing_date_day_gap": 0,
+              "predecessor_filing_date": "2026-12-22",
+              "predecessor_report_date": "2026-12-22",
+              "predecessor_signature_count": 0,
+              "reasons": [
+                "predecessor_within_45_days",
+                "same_filing_date",
+                "same_report_date_from_official_title"
+              ],
+              "score": 105.0,
+              "transaction_signature_jaccard_similarity": null
+            },
+            {
+              "amendment_filing_date": "2026-12-22",
+              "amendment_report_date": "2026-12-22",
+              "amendment_signature_count": 0,
+              "document_id": "senate-ptr-06b7b716-bdc0-4c47-a4aa-96624e1e702c",
+              "exact_report_date_match": false,
+              "exact_transaction_signature_overlap_count": 0,
+              "filing_date_day_gap": 35,
+              "predecessor_filing_date": "2026-11-17",
+              "predecessor_report_date": "2026-11-17",
+              "predecessor_signature_count": 0,
+              "reasons": [
+                "predecessor_within_45_days"
+              ],
+              "score": 4.7826,
+              "transaction_signature_jaccard_similarity": null
+            },
+            {
+              "amendment_filing_date": "2026-12-22",
+              "amendment_report_date": "2026-12-22",
+              "amendment_signature_count": 0,
+              "document_id": "senate-ptr-21941188-c04d-4713-8e6f-d954918e93fd",
+              "exact_report_date_match": false,
+              "exact_transaction_signature_overlap_count": 0,
+              "filing_date_day_gap": 35,
+              "predecessor_filing_date": "2026-11-17",
+              "predecessor_report_date": "2026-11-17",
+              "predecessor_signature_count": 0,
+              "reasons": [
+                "predecessor_within_45_days"
+              ],
+              "score": 4.7826,
+              "transaction_signature_jaccard_similarity": null
+            }
+          ],
+          "evidence_type": "scored_predecessor_candidates",
+          "minimum_score_margin": 15,
+          "score_margin": 0.0,
+          "selection_threshold": 80,
+          "transaction_signature_algorithm": "normalized-official-date-action-owner-asset-ticker-amount-sha256"
+        }
+      ],
+      "report_date": "2026-12-22",
+      "source_record_preserved": true,
+      "source_tier": "official",
+      "source_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
+      "transaction_signature_count": 0
     }
   ],
   "schema_version": "disclosure-amendment-reconciliation-v2",
   "summary": {
-    "amendment_document_count": 222,
+    "amendment_document_count": 223,
     "amendment_with_transaction_signature_count": 169,
     "chamber_counts": {
-      "Senate": 222
+      "Senate": 223
     },
     "destructive_change_count": 0,
     "linkage_confidence_counts": {
-      "ambiguous_scored_candidates": 147,
+      "ambiguous_scored_candidates": 148,
       "candidate_date_and_signature_evidence": 21,
       "candidate_exact_report_date": 9,
       "none": 45
     },
     "linked_candidate_count": 30,
     "report_date_evidence_link_count": 9,
-    "source_document_count": 10308,
-    "source_record_preserved_count": 222,
+    "source_document_count": 10315,
+    "source_record_preserved_count": 223,
     "status_counts": {
-      "ambiguous_predecessor_candidates": 147,
+      "ambiguous_predecessor_candidates": 148,
       "candidate_predecessor_identified": 30,
       "predecessor_not_identified": 45
     },
     "transaction_signature_evidence_link_count": 21,
-    "unlinked_or_ambiguous_count": 192
+    "unlinked_or_ambiguous_count": 193
   }
 }

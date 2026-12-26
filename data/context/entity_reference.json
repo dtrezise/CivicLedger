@@ -27442,8 +27442,8 @@
     }
   ],
   "context_label": "Canonical entity reference compiled from source-backed CivicLedger context. Unresolved or ambiguous labels are retained for review; no identifier, ownership relationship, or effective date is inferred.",
-  "dataset_hash": "6083861210f15a6eb50bc53bac37225dfaa9006bf1c4ec8538ab6756dfa567b1",
-  "generated_at": "2026-12-23",
+  "dataset_hash": "f0aa4c62a8ac2cd487e56573d279bc5fcb5ceab8ce540dbb6255caba47f18798",
+  "generated_at": "2026-12-26",
   "methodology": {
     "identity_resolution": "Deterministic exact matching on SEC CIK, source entity ID, unique supported ticker, or exact normalized issuer name. Fuzzy matching is disabled.",
     "quality_policy": "Unsupported and multiply matched labels remain review issues and do not create links.",
@@ -41091,7 +41091,7 @@
           "confidence": 1.0,
           "id": "b1e2f264-71c2-552e-8415-d6f18ca14f5d",
           "normalized_alias": "visa inc v st",
-          "occurrence_count": 92,
+          "occurrence_count": 93,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -41099,7 +41099,7 @@
               "source_record_id": "house-ptr-2021-20019267-row-0025"
             }
           ],
-          "record_hash": "99b8e2acba7660ce8da7671fa34a6c6994d43f3ea0623e87b332aab8c5474e78",
+          "record_hash": "3f0abc4f66194a7020c2b9ec4f471f5231633c6879dea9a36c2b758b80a925a8",
           "sample_transaction_ids": [
             "house-ptr-2021-20019267-row-0025",
             "house-ptr-2021-20019530-row-0146",
@@ -41712,7 +41712,7 @@
       },
       "normalized_name": "visa inc",
       "organization_type": "company",
-      "record_hash": "e7a89c8f6915456984d165484f66de42fa5ceb646b4802aaf372066d5a90bc9d",
+      "record_hash": "aae4f3ff29d29396584ce67dd25991444919d47114f6fe4297d6c7029e1035df",
       "sector_assignments": [
         {
           "confidence": 0.9,
@@ -170202,7 +170202,7 @@
           "confidence": 1.0,
           "id": "801585a4-d251-5194-9607-d57646ed3b07",
           "normalized_alias": "nvidia corporation common stock nvda st",
-          "occurrence_count": 164,
+          "occurrence_count": 165,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -170210,7 +170210,7 @@
               "source_record_id": "house-ptr-2024-20024271-row-0001"
             }
           ],
-          "record_hash": "badef8c7203282af601258b11990398295a4d9d2851014f7e039a8bd30e7929d",
+          "record_hash": "e2f34be10243c9430946b2304f697ad76ede5c3272e7b31ba45f0c633bc1b436",
           "sample_transaction_ids": [
             "house-ptr-2024-20024271-row-0001",
             "house-ptr-2024-20024612-row-0037",
@@ -170847,7 +170847,7 @@
       },
       "normalized_name": "nvidia corporation",
       "organization_type": "company",
-      "record_hash": "ff9e4e01dc031beeb6a72701bf49dfa5673e4aefc779aaae057b208b36ae0524",
+      "record_hash": "3116a83453eaf2ad50049ac2f1c92cdf560f37af82a64fb39dc1e1808a8d249c",
       "sector_assignments": [
         {
           "confidence": 0.9,
@@ -257124,7 +257124,7 @@
           "confidence": 1.0,
           "id": "8b676603-f5d2-5f96-a0cb-4e9da2c5ef7a",
           "normalized_alias": "jp morgan chase co common stock jpm st",
-          "occurrence_count": 66,
+          "occurrence_count": 68,
           "provenance": [
             {
               "source_field": "asset_display_name",
@@ -257132,7 +257132,7 @@
               "source_record_id": "house-ptr-2024-20024481-row-0004"
             }
           ],
-          "record_hash": "305962050db46c5810cdd6e353305162c841b03b5f945c4bd024c6aed76f1879",
+          "record_hash": "bc2bb52e8dd523fa3db43daffb963c3c2ded1ab66197c5cdf196e2d82ffa7225",
           "sample_transaction_ids": [
             "house-ptr-2024-20024481-row-0004",
             "house-ptr-2024-20024672-row-0025",
@@ -257944,7 +257944,7 @@
       },
       "normalized_name": "jpmorgan chase co",
       "organization_type": "company",
-      "record_hash": "1435f249d57ff1bf62c7811d4199172ec70c33af7bd478b784c52ef26de4f8b7",
+      "record_hash": "47bc1b52824613037bb9234e43fc466a84e0e65338597338b11a55509d72843e",
       "sector_assignments": [
         {
           "confidence": 0.9,
@@ -299290,32 +299290,6 @@
       "ticker": "CMCSK"
     },
     {
-      "id": "0bbb2737-a6f7-5b01-8a86-6d7d4c4bc567",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "asml holding n v new york registry shares asml st",
-      "observed_label": "ASML Holding N.V. - New York Registry Shares (ASML) [ST]",
-      "occurrence_count": 50,
-      "record_hash": "43c20a576c22cdcae93d6d5f9aef56e01b1e60efcf25ecff5f533448af15db21",
-      "sample_transaction_ids": [
-        "house-ptr-2022-20020925-row-0001",
-        "house-ptr-2022-20021045-row-0003",
-        "house-ptr-2022-20021226-row-0004",
-        "house-ptr-2022-20021704-row-0002",
-        "house-ptr-2023-20022480-row-0009",
-        "house-ptr-2023-20022683-row-0012",
-        "house-ptr-2023-20023077-row-0001",
-        "house-ptr-2023-20023083-row-0014",
-        "house-ptr-2023-20023404-row-0045",
-        "house-ptr-2023-20023500-row-0010"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "ASML"
-    },
-    {
       "evidence_record_id": "sec-issuer-alias:0000052988:J",
       "id": "0bc70a1d-828d-55df-b981-9534a84721b4",
       "issue_type": "unsupported_sec_alias_label",
@@ -330914,6 +330888,24 @@
       "ticker": "PSTH"
     },
     {
+      "id": "4393cb31-b512-5475-874d-0b7cfa7d37e4",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "bok financial corporation common stock bokf st",
+      "observed_label": "BOK Financial Corporation - Common Stock (BOKF) [ST]",
+      "occurrence_count": 2,
+      "record_hash": "b2890ca4916a8fd8be8606d44e732549d4af8e0a89a30b0a44c88a13c4d33317",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20038076-row-0002",
+        "house-ptr-2026-20038076-row-0003"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "BOKF"
+    },
+    {
       "id": "43953b9e-fa93-5272-92b4-149ba5c7105e",
       "issue_type": "unresolved_disclosed_ticker",
       "normalized_label": "berkshire hathaway inc brk a st",
@@ -331399,28 +331391,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "MPW"
-    },
-    {
-      "id": "442ea235-cd9f-5f40-a5ed-dc80dd9fa55a",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "exxonmobil holdings corporation common stock xom st",
-      "observed_label": "ExxonMobil Holdings Corporation Common Stock (XOM) [ST]",
-      "occurrence_count": 6,
-      "record_hash": "32f39d4c13e4a98aa7bdd76828f5a41d5aba73a00c4a7813bfe1571f713f62a6",
-      "sample_transaction_ids": [
-        "house-ptr-2026-20035047-row-0002",
-        "house-ptr-2026-20035130-row-0004",
-        "house-ptr-2026-20035130-row-0005",
-        "house-ptr-2026-20035491-row-0034",
-        "house-ptr-2026-20035563-row-0011",
-        "house-ptr-2026-20035776-row-0064"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "XOM"
     },
     {
       "evidence_record_id": "sec-issuer-alias:0001156375:CME",
@@ -346794,32 +346764,6 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "BIVV"
-    },
-    {
-      "id": "5f23d2f4-8837-53ee-8009-451214ae46a1",
-      "issue_type": "unresolved_disclosed_ticker",
-      "normalized_label": "lowe s companies inc common stock low st",
-      "observed_label": "Lowe's Companies, Inc. Common Stock (LOW) [ST]",
-      "occurrence_count": 27,
-      "record_hash": "3607d7fe4b102fb72de311361f48796db6323e46d67168930e9effe5ee76623a",
-      "sample_transaction_ids": [
-        "house-ptr-2024-20024461-row-0021",
-        "house-ptr-2024-20025119-row-0008",
-        "house-ptr-2024-20025207-row-0014",
-        "house-ptr-2024-20025419-row-0064",
-        "house-ptr-2024-20025419-row-0065",
-        "house-ptr-2024-20025680-row-0010",
-        "house-ptr-2024-20025712-row-0037",
-        "house-ptr-2024-20025804-row-0018",
-        "house-ptr-2025-20024346-row-0072",
-        "house-ptr-2025-20027879-row-0037"
-      ],
-      "severity": "review",
-      "source_datasets": [
-        "house_ptr_transactions"
-      ],
-      "source_id": "disclosure_labels",
-      "ticker": "LOW"
     },
     {
       "id": "5f26be3f-5f6d-5b9a-80ee-748cc3118823",
@@ -368698,6 +368642,29 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "WTW"
+    },
+    {
+      "id": "892d7db7-31fc-5565-9bc9-c7b18d47e30e",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "exxonmobil holdings corporation common stock xom st",
+      "observed_label": "ExxonMobil Holdings Corporation Common Stock (XOM) [ST]",
+      "occurrence_count": 7,
+      "record_hash": "ae65d24053ce740ae8d91a8b7e1e9439afcda63f2c6168fdd9020cdec4c13da7",
+      "sample_transaction_ids": [
+        "house-ptr-2026-20035047-row-0002",
+        "house-ptr-2026-20035130-row-0004",
+        "house-ptr-2026-20035130-row-0005",
+        "house-ptr-2026-20035491-row-0034",
+        "house-ptr-2026-20035563-row-0011",
+        "house-ptr-2026-20035776-row-0064",
+        "house-ptr-2026-20038076-row-0017"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "XOM"
     },
     {
       "id": "89416b61-1bcf-54dd-ac6b-77e4b42be60b",
@@ -393311,6 +393278,32 @@
       "ticker": "HNDL"
     },
     {
+      "id": "b6cef311-b675-5e8a-941f-e1ef0feb43bd",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "asml holding n v new york registry shares asml st",
+      "observed_label": "ASML Holding N.V. - New York Registry Shares (ASML) [ST]",
+      "occurrence_count": 51,
+      "record_hash": "d8fe7661a11946bc3e68e073a6fed49cdcaa6c98091a7dcc3fdcec19353516d9",
+      "sample_transaction_ids": [
+        "house-ptr-2022-20020925-row-0001",
+        "house-ptr-2022-20021045-row-0003",
+        "house-ptr-2022-20021226-row-0004",
+        "house-ptr-2022-20021704-row-0002",
+        "house-ptr-2023-20022480-row-0009",
+        "house-ptr-2023-20022683-row-0012",
+        "house-ptr-2023-20023077-row-0001",
+        "house-ptr-2023-20023083-row-0014",
+        "house-ptr-2023-20023404-row-0045",
+        "house-ptr-2023-20023500-row-0010"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "ASML"
+    },
+    {
       "id": "b6d06326-481c-5917-97c0-bf7c9ad04fd0",
       "issue_type": "unresolved_asset_resolution",
       "normalized_label": "EUROZONE ISHARES MSCI ETF",
@@ -395672,6 +395665,32 @@
       ],
       "source_id": "disclosure_labels",
       "ticker": "UNVGY"
+    },
+    {
+      "id": "bbf4240f-a95d-513e-bf65-dabd3dc94260",
+      "issue_type": "unresolved_disclosed_ticker",
+      "normalized_label": "lowe s companies inc common stock low st",
+      "observed_label": "Lowe's Companies, Inc. Common Stock (LOW) [ST]",
+      "occurrence_count": 29,
+      "record_hash": "69a3d460cbb47a0bb7590fcd35158dd8165459f5b31feb3c9b82e1d7b5be895e",
+      "sample_transaction_ids": [
+        "house-ptr-2024-20024461-row-0021",
+        "house-ptr-2024-20025119-row-0008",
+        "house-ptr-2024-20025207-row-0014",
+        "house-ptr-2024-20025419-row-0064",
+        "house-ptr-2024-20025419-row-0065",
+        "house-ptr-2024-20025680-row-0010",
+        "house-ptr-2024-20025712-row-0037",
+        "house-ptr-2024-20025804-row-0018",
+        "house-ptr-2025-20024346-row-0072",
+        "house-ptr-2025-20027879-row-0037"
+      ],
+      "severity": "review",
+      "source_datasets": [
+        "house_ptr_transactions"
+      ],
+      "source_id": "disclosure_labels",
+      "ticker": "LOW"
     },
     {
       "id": "bbf5e4a5-a7c8-5228-a8b4-04d3d63c4c22",
@@ -432463,173 +432482,173 @@
   ],
   "source_snapshots": [
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/context/asset_resolution.json",
-      "record_hash": "1354c88281a38438a17c59c0761cf56ee01c3e0eec3f05dceb934afd23e1fb69",
+      "record_hash": "9a8bb848392171a53dd6da9a8dc19819ca9b571de195c0299d34cc416c3084f3",
       "schema_version": "asset-resolution-context-v1",
-      "sha256": "5e2b560f22ebc14ecdba032f840a12bf16dc5146f88a02b6353352f45ab4afd0",
+      "sha256": "7bcd85757f819ddc7fb067fc151bb540a701cdf226e00f5ca62bbe654b113952",
       "source_id": "asset_resolution",
       "source_tier": "curated_parser_context"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/context/company_entity_reference.json",
-      "record_hash": "8a26b93d680df4d182e52c970db8abdc51e09507de0063437fbfeeba4d9592f4",
+      "record_hash": "2425a781d241d21a56259ae58aade1ef60316b8d8857e56aa736e684ad91e100",
       "schema_version": "company-entity-reference-v1",
       "sha256": "dac8161d784b5a41ab527a8d60f54dbc0997ffdca0e3cd2d7672d139e354095d",
       "source_id": "company_entity_reference",
       "source_tier": "curated_context"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "logical:combined-disclosure-labels",
-      "record_hash": "e640a82451a5d3d1cf7d0d98ea542e4753f171661c271948082adc6637c14a62",
+      "record_hash": "16736139430dccb105fe9b44629b381e0fdb47d0641699c86024d5c095e14b3b",
       "schema_version": "combined-disclosure-labels-v1",
-      "sha256": "587565f7bf0a3517da290b0a8d3ecd579f242e1689c35c3db9cb52226dab1f33",
+      "sha256": "e51c1bc76addb30be39a31cb0660c280f16dea9846e762d3446095296d8129ac",
       "source_id": "disclosure_labels",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2015.json",
-      "record_hash": "26b9e886c9ca5dddde10f7e57a63d52364cc90bcec7af89eeedaf8ed275a4123",
+      "record_hash": "02baacc4d771bc1baf2789ac977b6ab3dfb61b7ce092aec70f522d24a4a169ae",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "53dd217d53d9c1c76ef088406ed5e42b2396ea9918e8784655f73bc1eb248f3b",
+      "sha256": "f5931ef1de0fbb2f728ac3ed44823668166eae21fa87cdcfb3a7a1182d5ead76",
       "source_id": "house_ptr_transactions:2015",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2016.json",
-      "record_hash": "d343b6a565a0de6ee83589ddb6b9da0fe3f57ea6883b357c4db35fdf241e29cf",
+      "record_hash": "468272525bf2f0651680ac59040a9bb102db45b731417f20bfa8c60049a8b1eb",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "c45bde2c71884033ced64f6ad54ebd0441d888f220a1c6ec4283eb4047fdbb44",
+      "sha256": "50bebc9961f494f979692edba05cb1b396300acaf890a3782f0ce873face291a",
       "source_id": "house_ptr_transactions:2016",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2017.json",
-      "record_hash": "2c64246aadab104a81ab6ebef1e8a4ea631e4ca632a2a0a553a6d27728c44e9d",
+      "record_hash": "568239a1489c5b309ec7157498793c604b59c6c700993da9f3dc23dcbbb7ef89",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "3db71d5df01f1664b85184c9dfe9b60dda09f5cc7574922e45a6f801b96e874f",
+      "sha256": "b0617c8c86d15c69ecea4448a4f6203973f7ca917781236756c06882e36643d8",
       "source_id": "house_ptr_transactions:2017",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2018.json",
-      "record_hash": "0bb3f3563add747e6ca13b14e93fd41f2ade1bc978024dc5eac334f49d6758dd",
+      "record_hash": "6ff0a998454856b2d14acc6040cced1705536438808401747ee74d1efbe8c50e",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "2f11a88a8e85e0e7a815d95442fb7548cd0f2c4aaf6249ea910b8281acffd161",
+      "sha256": "38f05ef3c46fb10cb0f89b0c5fabf6519222b3faa5944f5003687cf07ae3fe26",
       "source_id": "house_ptr_transactions:2018",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2019.json",
-      "record_hash": "cc1c8d61b645416ebd35f5b214247f0fa89ac00a30edf91575d6519f881ea8e3",
+      "record_hash": "bf5cbdc54d07ee1b4721937b2f2621e60123c07ee70b150e46a9deffbc623522",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "52578c1d118da3c46733863cff4c4748d4ad6e1797a71bd9178b809042949bf0",
+      "sha256": "acd407c0528f34a91928bdc5707565fbd925caa2250621f7f658948bcc3d21d7",
       "source_id": "house_ptr_transactions:2019",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2020.json",
-      "record_hash": "3262d4aea3e0beced949dc29f4a95124059bd0b489841575c62832b4b06e2269",
+      "record_hash": "83ffb4c5b7072557186e51f8ee4395a434e65c399edb8c66dd531cdcf55d8ffa",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "445deb4836a2924dd8bb86232756867a8fa7fa27a654e43bee41a761338acb93",
+      "sha256": "b677f96f08a96dbe933c2b4b4fef30d17425f8d8ca14fd62e2e71c1434246bc7",
       "source_id": "house_ptr_transactions:2020",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2021.json",
-      "record_hash": "b6c5df78d54c86b996acf149a0d70663619075b4aaafd9f60d90271876f6f433",
+      "record_hash": "9da35b383b7d290b9bb7b4f2f286902b22e50482f9e0b5b5ca46921b6e4641b6",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "0f34aaf5745593ea8bb6a568f38a5dd5c8caa5c9a5152042109cf49145502b14",
+      "sha256": "2562197e03f2e645b38aaf7d450ddd0e4068d727c8743cdfb8127f934e7b52b2",
       "source_id": "house_ptr_transactions:2021",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2022.json",
-      "record_hash": "94e3f9651952c05537f0f96752cec3f31c4ce03c45066916c1572c79b503e413",
+      "record_hash": "9c7af292bad822d4c437ca94f5601a1fdd0deeee713f5584e3a532a8ccc77242",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "3a81cb8e48eb94fb1d691db2e6820075caca2a11649e29fc703d2f1e8de0445b",
+      "sha256": "22324f38b263ed09b24eb8113ce1f964ad6402759b20f9a1d4ec0625f425ac7f",
       "source_id": "house_ptr_transactions:2022",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2023.json",
-      "record_hash": "a8b6a4066276015d7f540f96b9bdb8cb4f92931b425e82857421051c72c9bbd3",
+      "record_hash": "89bed390b65c3029ef545f7616e2e76992a7bdeb707110543a414c972f895bce",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "82ccb8b3a8aa07ddbd799b2adb3d85e06233d1a25b2adaa01694ef908f22ba89",
+      "sha256": "5ca1650b9d75fe8219c64532ce2acf33e32058de5c76b694a9dc461f21c94c9f",
       "source_id": "house_ptr_transactions:2023",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2024.json",
-      "record_hash": "d0ba1090b362e3474295348bdbbe405bf8684b42974c78f2baf067631cd4632f",
+      "record_hash": "7ecbda50f2be3db4b1f5160e947de88f03a24c416a2bd9fea430e996b217a534",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "62d5c6cf7ab87287fedcabfeb15f5857b40f4e6c7658a0e472503c3cb1763e5a",
+      "sha256": "e9afb24729ca99ccf46aa7b6727809f347319b139e7f4de1d3bbfc9495688b85",
       "source_id": "house_ptr_transactions:2024",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2025.json",
-      "record_hash": "d22ab46ae503c29cd28d450c7c5147e8db5b07c374cace62264e021d213b3fbc",
+      "record_hash": "2ac827ae2198898e710f7204804a878487dc406fe6fec930eb5fa6219ed353e0",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "ff1c2712d528df9c6fee744d1d46383546e1a54ffe8fb9c27bafa4bdadf1dba2",
+      "sha256": "0c623318545f43c41367d3e5814a0e69d6f8f48377af2531ab0cb22e74fe1b6d",
       "source_id": "house_ptr_transactions:2025",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr/2026.json",
-      "record_hash": "57df553fabf280b56b1d6f958150384976af7e2b9d92595a74c786046fa1a54a",
+      "record_hash": "6fe559ff24d3729e1d395d7f192657f12e9f8e3022471814707a12c579575ef8",
       "schema_version": "house-ptr-year-partition-v1",
-      "sha256": "759389f4db1c6d558e0ff64c6aff16d009bc7d615cfdd9f2aeb381b5e18cb2aa",
+      "sha256": "04867d41c85fcf68ca71e23fc507acb2d85fbfa512f031e5bbc36a64abe45a6e",
       "source_id": "house_ptr_transactions:2026",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/house_ptr_transactions.json",
-      "record_hash": "e8b20a595e8ec81b2f7e40d5dcf7041644c4dc01b9402bfd8ed0eca1882fd061",
+      "record_hash": "5d30266c3361f904ade4d607a894df5656dc2ed1012a4cd3b809731d9d0f8168",
       "schema_version": "house-ptr-transactions-manifest-v2",
-      "sha256": "44dec654feb3709ad973181e0d0b87eef360aa3a98820f0dcbe8703c9fd5313a",
+      "sha256": "c4a799f8b164f09abb94b4ad773b6e5d14aeb36054d6fab9586ec3f8ac9d3e45",
       "source_id": "house_ptr_transactions:index",
       "source_tier": "official_parser_preview"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/context/market_prices.json",
-      "record_hash": "88eadcaa8f627367d777ad86cd65a3fb41b824022e30efa1e11b57fd35113151",
+      "record_hash": "c66e980fec769b017ef94f1c54040a78f6a0738dafc73528881ed3b982def393",
       "schema_version": null,
-      "sha256": "d3ee7aa0fb7e4084c21ae21127639b24b1fe8334f06a97720afec92081e30f74",
+      "sha256": "473e1acaa5d058648b8979422f261ff885089933fef5cb4f61fdbc94355027e6",
       "source_id": "market_prices",
       "source_tier": "market_data_provider"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "backend/app/services/market_prices.py#TICKER_HISTORY",
-      "record_hash": "afc0d9fb9f1e996b428b25a71551ba92f78233b32865b933c0ad061c0c4be37d",
+      "record_hash": "d5b0057bcb0e68bb3f6bf825b23378a42d9dcca90f35a4b308b3b3be208feb3e",
       "schema_version": "ticker-history-v1",
       "sha256": "2f9b2b07f8a786ac7d4a5627323ee6af92911676d7bcd35888c1fb6c17b7cf08",
       "source_id": "market_ticker_history",
       "source_tier": "source_checked_curated_reference"
     },
     {
-      "artifact_date": "2026-12-23",
+      "artifact_date": "2026-12-26",
       "path": "data/disclosures/presidential_oge_transactions.json",
-      "record_hash": "a6bf5a016fa6fc84b544c78c0c92ac21ec5ab4019a7b3e67c54c4404ec36b542",
+      "record_hash": "57aa45cb381f985087e996dc18f5f1359bcdfc09dfdc7c7514add38b82ae2bfc",
       "schema_version": "presidential-oge-transactions-v1",
-      "sha256": "72e09306ab53b4e2d6d97e80806a8d5a29e0994c0d516a55f342e7e5d74b879a",
+      "sha256": "2c4ae83b002800ea16b4373ef87601cd77017978447dd94d81c8c09f043069fe",
       "source_id": "presidential_oge_transactions",
       "source_tier": "official_parser_preview"
     },
@@ -432669,10 +432688,10 @@
     "identifier_count": 1096,
     "issuer_count": 1152,
     "organization_count": 1154,
-    "quality_issue_count": 7477,
+    "quality_issue_count": 7478,
     "quality_issue_counts": {
       "unresolved_asset_resolution": 545,
-      "unresolved_disclosed_ticker": 5520,
+      "unresolved_disclosed_ticker": 5521,
       "unsupported_sec_alias_label": 1412
     },
     "relationship_count": 0,

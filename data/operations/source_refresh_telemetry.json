@@ -5,9 +5,9 @@
       "baseline_schema_version": "house-disclosure-index-v1",
       "baseline_summary_sha256": "a41c8f1355180c8aaf1ca23efb99c1c8cace62b1ede358c2f144dfae5ac66aff",
       "count_metric": "source_index_row_count",
-      "current_record_count": 41755,
+      "current_record_count": 41759,
       "current_schema_version": "house-disclosure-index-v1",
-      "current_summary_sha256": "971f3914bbf42e4e9ebaf9fde88a0e690bb5783f8b9c7fdbf1babcfe8a6cb545",
+      "current_summary_sha256": "4fb400b80dac17b91a0c137e1b209c45e75fb176fa986b574192d4ac121a9707",
       "path": "data/disclosures/house_disclosure_index.json",
       "source_id": "house-disclosure-index",
       "status": "changed"
@@ -17,9 +17,9 @@
       "baseline_schema_version": "house-ptr-transactions-manifest-v2",
       "baseline_summary_sha256": "92db9f44895ffd97d5148fdda7d37648edb184c283a3a0e1012d15d00bab0dba",
       "count_metric": "processed_document_count",
-      "current_record_count": 7734,
+      "current_record_count": 7737,
       "current_schema_version": "house-ptr-transactions-manifest-v2",
-      "current_summary_sha256": "46e18d875d77916f33a5e69b4f75c14bf3a1472773955faadd9ef8361f5eb4ed",
+      "current_summary_sha256": "7e84830264b1a70cad6d4a8c53182d9ce802b0cdbf99f49e4efb241689597605",
       "path": "data/disclosures/house_ptr_transactions.json",
       "source_id": "house-ptr-transactions",
       "status": "changed"
@@ -53,9 +53,9 @@
       "baseline_schema_version": "senate-disclosure-index-v1",
       "baseline_summary_sha256": "4a40fbb22294b0654143cf764e533980a8975decfab2dcbdab8a95e7ec283950",
       "count_metric": "document_count",
-      "current_record_count": 2440,
+      "current_record_count": 2443,
       "current_schema_version": "senate-disclosure-index-v1",
-      "current_summary_sha256": "92b3b02c1f54d13d81ee67a69d674841f4d787f2fb03e5675ef2e1a58f8661d3",
+      "current_summary_sha256": "2ff24e19ff9c967ec35d7bb20f2902248a0876800888a0aeb34d7f6a1119764c",
       "path": "data/disclosures/senate_disclosure_index.json",
       "source_id": "senate-disclosure-index",
       "status": "changed"
@@ -73,11 +73,11 @@
       "status": "changed"
     }
   ],
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-26",
   "interpretation_boundary": "Operational source-refresh signals only. Failures and aggregate drift are review queues, not evidence about an official, trade, or event.",
   "refresh_duration": {
     "maximum": 5085.0,
-    "p50": 663.0,
+    "p50": 678.0,
     "p95": 4263.0,
     "runs": [
       {
@@ -1411,6 +1411,15 @@
         "source_id": "scheduled-live-refresh",
         "started_at": "2026-12-23T17:28:50Z",
         "status": "success"
+      },
+      {
+        "completed_at": "2026-12-26T16:42:36Z",
+        "duration_seconds": 682.0,
+        "failure_count": 0,
+        "run_id": "51975538630-1",
+        "source_id": "scheduled-live-refresh",
+        "started_at": "2026-12-26T16:31:14Z",
+        "status": "success"
       }
     ],
     "unit": "seconds"
@@ -1638,8 +1647,8 @@
   "summary": {
     "data_drift_count": 6,
     "failed_refresh_count": 35,
-    "measured_refresh_count": 148,
-    "refresh_run_count": 148,
+    "measured_refresh_count": 149,
+    "refresh_run_count": 149,
     "source_failure_count": 36
   }
 }
